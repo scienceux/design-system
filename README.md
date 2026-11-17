@@ -15,10 +15,10 @@ The master copy of the ScienceUX design system for websites, packaged as a Claud
 
 Claude Code looks for skills in a `skills` folder inside `.claude` in your home folder. Put this folder there under the name `scienceux-design-system`.
 
-Once this folder is a shared git repo, each member clones it there:
+Each member clones the repo there (you need access to the scienceux organisation on GitHub):
 
 ```bash
-git clone <repo-url> ~/.claude/skills/scienceux-design-system
+git clone https://github.com/scienceux/design-system.git ~/.claude/skills/scienceux-design-system
 ```
 
 and runs `git pull` in it to get updates.
