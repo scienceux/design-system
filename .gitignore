@@ -2,3 +2,10 @@ node_modules/
 .tokens-build/
 src/styles/generated/
 .DS_Store
+
+# AI working files (kept off GitHub)
+CLAUDE.md
+AGENTS.md
+.claude/
+PLAN.md
+HANDOFF.md
