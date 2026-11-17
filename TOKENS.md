@@ -1,0 +1,106 @@
+# ScienceUX tokens
+
+Generated from `kit/design/tokens.json` by `node scripts/check.mjs`. Do not edit by hand.
+
+## Semantic colours (use these first)
+
+The class is the prefix plus the name, for example `bg-surface-page`, `text-text-primary`, `border-border-subtle`. They switch with the theme on their own.
+
+| Name | Use with | Light | Dark |
+|---|---|---|---|
+| `text-primary` | text- | {color.neutral.900} #171717 | {color.neutral.50} #fafafa |
+| `text-body` | text- | {color.neutral.700} #404040 | {color.neutral.200} #e5e5e5 |
+| `text-secondary` | text- | {color.neutral.600} #525252 | {color.neutral.300} #d4d4d4 |
+| `text-muted` | text- | {color.neutral.500} #737373 | {color.neutral.400} #a3a3a3 |
+| `text-link` | text- | {color.neutral.900} #171717 | {color.neutral.50} #fafafa |
+| `text-on-primary` | text- | {color.white} #ffffff | {color.neutral.100} #f5f5f5 |
+| `surface-page` | bg- | {color.neutral.50} #fafafa | {color.neutral.950} #0a0a0a |
+| `surface-muted` | bg- | {color.neutral.200} #e5e5e5 | {color.neutral.800} #262626 |
+| `surface-subtle` | bg- | {color.neutral.50} #fafafa | {color.neutral.900} #171717 |
+| `surface-inverse` | bg- | {color.neutral.950} #0a0a0a | {color.neutral.900} #171717 |
+| `surface-elevated` | bg- | {color.white} #ffffff | {color.neutral.800} #262626 |
+| `border-default` | border- | {color.neutral.900} #171717 | {color.neutral.700} #404040 |
+| `border-subtle` | border- | {color.neutral.200} #e5e5e5 | {color.neutral.800} #262626 |
+| `border-muted` | border- | {color.neutral.400} #a3a3a3 | {color.neutral.600} #525252 |
+| `action-primary` | bg- / text- / border- | {color.neutral.900} #171717 | {color.white} #ffffff |
+| `action-primary-content` | bg- / text- / border- | {color.white} #ffffff | {color.neutral.900} #171717 |
+| `action-secondary` | bg- / text- / border- | {color.neutral.100} #f5f5f5 | {color.neutral.800} #262626 |
+| `action-secondary-content` | bg- / text- / border- | {color.neutral.900} #171717 | {color.neutral.200} #e5e5e5 |
+| `action-outline-content` | bg- / text- / border- | {color.neutral.900} #171717 | {color.neutral.50} #fafafa |
+| `action-outline-border` | bg- / text- / border- | {color.neutral.900} #171717 | {color.neutral.700} #404040 |
+| `feedback-success` | text- / bg- / border- | {color.green.700} #15803d | {color.green.400} #4ade80 |
+| `feedback-success-surface` | text- / bg- / border- | {color.green.50} #f0fdf4 | {color.green.950} #052e16 |
+| `feedback-success-border` | text- / bg- / border- | {color.green.200} #bbf7d0 | {color.green.800} #166534 |
+| `feedback-error` | text- / bg- / border- | {color.red.700} #b91c1c | {color.red.400} #f87171 |
+| `feedback-error-surface` | text- / bg- / border- | {color.red.50} #fef2f2 | {color.red.950} #450a0a |
+| `feedback-error-border` | text- / bg- / border- | {color.red.200} #fecaca | {color.red.800} #991b1b |
+| `feedback-warning` | text- / bg- / border- | {color.yellow.800} #854d0e | {color.yellow.400} #facc15 |
+| `feedback-warning-surface` | text- / bg- / border- | {color.yellow.50} #fefce8 | {color.yellow.950} #422006 |
+| `feedback-warning-border` | text- / bg- / border- | {color.yellow.200} #fef08a | {color.yellow.800} #854d0e |
+| `feedback-info` | text- / bg- / border- | {color.blue.700} #1d4ed8 | {color.blue.400} #60a5fa |
+| `feedback-info-surface` | text- / bg- / border- | {color.blue.50} #eff6ff | {color.blue.950} #172554 |
+| `feedback-info-border` | text- / bg- / border- | {color.blue.200} #bfdbfe | {color.blue.800} #1e40af |
+
+## Palette (only when no semantic colour fits, for example hover steps)
+
+| Family | Steps |
+|---|---|
+| `neutral` | 50 #fafafa, 100 #f5f5f5, 200 #e5e5e5, 300 #d4d4d4, 400 #a3a3a3, 500 #737373, 600 #525252, 700 #404040, 800 #262626, 900 #171717, 950 #0a0a0a |
+| `red` | 50 #fef2f2, 100 #fee2e2, 200 #fecaca, 300 #fca5a5, 400 #f87171, 500 #ef4444, 600 #dc2626, 700 #b91c1c, 800 #991b1b, 900 #7f1d1d, 950 #450a0a |
+| `blue` | 50 #eff6ff, 100 #dbeafe, 200 #bfdbfe, 300 #93c5fd, 400 #60a5fa, 500 #3b82f6, 600 #2563eb, 700 #1d4ed8, 800 #1e40af, 900 #1e3a8a, 950 #172554 |
+| `green` | 50 #f0fdf4, 100 #dcfce7, 200 #bbf7d0, 300 #86efac, 400 #4ade80, 500 #22c55e, 600 #16a34a, 700 #15803d, 800 #166534, 900 #14532d, 950 #052e16 |
+| `lime` | 300 #c3df78, 400 #a4cd39, 500 #86ab26 |
+| `yellow` | 50 #fefce8, 100 #fef9c3, 200 #fef08a, 300 #fde047, 400 #facc15, 500 #eab308, 600 #ca8a04, 700 #a16207, 800 #854d0e, 900 #713f12, 950 #422006 |
+| `white` | #ffffff |
+| `black` | #000000 |
+
+## Type roles
+
+Pair the size utility with a family: `font-serif text-h2`, `font-sans text-body-md`, `font-mono text-button-md`.
+
+| Utility | Family | Size | Line height | Weight | Letter spacing |
+|---|---|---|---|---|---|
+| `text-heading-sm` | Source Serif 4,ui-serif,Georgia,serif | 19 | 1.26 | 500 | 0 |
+| `text-heading-md` | Source Serif 4,ui-serif,Georgia,serif | 24 | 1.33 | 400 | 0 |
+| `text-heading-lg` | Source Serif 4,ui-serif,Georgia,serif | 40 | 1.2 | 400 | 0 |
+| `text-overline` | JetBrains Mono,ui-monospace,SFMono-Regular,monospace | 12 | 1.5 | 500 | 0.05 |
+| `text-body-xs` | Work Sans,ui-sans-serif,system-ui,sans-serif | 12 | 1.5 | 400 | 0 |
+| `text-body-sm` | Work Sans,ui-sans-serif,system-ui,sans-serif | 14 | 1.5 | 400 | 0 |
+| `text-body-md` | Work Sans,ui-sans-serif,system-ui,sans-serif | 16 | 1.5 | 400 | 0 |
+| `text-body-lg` | Work Sans,ui-sans-serif,system-ui,sans-serif | 18 | 1.5 | 400 | 0 |
+| `text-h3` | Source Serif 4,ui-serif,Georgia,serif | 30 | 1.3 | 600 | 0 |
+| `text-label-lg` | Work Sans,ui-sans-serif,system-ui,sans-serif | 16 | 1.5 | 500 | 0 |
+| `text-label-md` | Work Sans,ui-sans-serif,system-ui,sans-serif | 14 | 1.5 | 500 | 0 |
+| `text-label-sm` | Work Sans,ui-sans-serif,system-ui,sans-serif | 12 | 1.5 | 500 | 0 |
+| `text-h2` | Source Serif 4,ui-serif,Georgia,serif | 36 | 1.25 | 500 | 0 |
+| `text-h4` | Source Serif 4,ui-serif,Georgia,serif | 24 | 1.35 | 600 | 0 |
+| `text-h5` | Work Sans,ui-sans-serif,system-ui,sans-serif | 20 | 1.4 | 600 | 0 |
+| `text-display-lg` | Source Serif 4,ui-serif,Georgia,serif | 60 | 1.2 | 500 | 0 |
+| `text-display-xl` | Source Serif 4,ui-serif,Georgia,serif | 72 | 1.0 | 400 | -1.6 |
+| `text-h1` | Source Serif 4,ui-serif,Georgia,serif | 48 | 1.2 | 500 | 0 |
+| `text-caption` | JetBrains Mono,ui-monospace,SFMono-Regular,monospace | 12 | 1.5 | 400 | 0 |
+| `text-code` | JetBrains Mono,ui-monospace,SFMono-Regular,monospace | 14 | 1.6 | 400 | 0 |
+| `text-button-lg` | JetBrains Mono,ui-monospace,SFMono-Regular,monospace | 18 | 1.5 | 500 | 0 |
+| `text-button-md` | JetBrains Mono,ui-monospace,SFMono-Regular,monospace | 16 | 1.5 | 500 | 0 |
+| `text-button-sm` | JetBrains Mono,ui-monospace,SFMono-Regular,monospace | 14 | 1.5 | 500 | 0 |
+| `text-h6` | Work Sans,ui-sans-serif,system-ui,sans-serif | 18 | 1.4 | 600 | 0 |
+
+Families: `font-sans` Work Sans, `font-serif` Source Serif 4, `font-mono` JetBrains Mono.
+
+## Spacing (also works as gap-, m-, w-, h-; the numeric Tailwind scale is available too)
+
+`p-none` 0px, `p-2xs` 2px, `p-xs` 4px, `p-sm` 8px, `p-md` 12px, `p-lg` 16px, `p-xl` 20px, `p-2xl` 24px, `p-3xl` 32px, `p-4xl` 40px, `p-5xl` 48px, `p-6xl` 56px, `p-7xl` 64px, `p-8xl` 80px, `p-9xl` 96px
+
+## Radius
+
+`rounded-none` 0px, `rounded-sm` 2px, `rounded-md` 4px, `rounded-lg` 6px, `rounded-xl` 8px, `rounded-2xl` 12px, `rounded-3xl` 16px, `rounded-4xl` 24px, `rounded-full` 9999px
+
+## Breakpoints
+
+`xs` 375px, `sm` 640px, `md` 768px, `lg` 1024px, `xl` 1280px, `2xl` 1536px
+
+## Shadows
+
+`shadow-sm` see tokens.json, `shadow-md` see tokens.json, `shadow-lg` see tokens.json, `shadow-xl` see tokens.json, `shadow-2xl` see tokens.json, `shadow-inner` see tokens.json
+
+Token counts: 162 global, 32 light, 32 dark.

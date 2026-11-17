@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@import "./fonts.css";
+@import "./generated/theme.css";
+@import "./generated/extras.css";
+@import "./generated/theme.dark.css";
+@import "./max-width-fix.css";
+@import "./motion.css";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/**
+ * Guard against horizontal page scroll on small screens.
+ *
+ * A stray element wider than the viewport gives the whole page a sideways
+ * drag on a phone — content slides away from under the thumb and the layout
+ * looks broken, while nothing on screen explains why. The header's download
+ * CTA did exactly this at 320px until it was wrapped.
+ *
+ * `clip` rather than `hidden` deliberately. `overflow-x: hidden` on a root
+ * element turns it into a scroll container, which silently breaks
+ * `position: sticky` descendants — the site header is sticky, so that cure
+ * would be worse than the disease. `clip` suppresses the scroll without
+ * creating a scroll container, leaving sticky intact.
+ *
+ * Only the page scroll is affected. Deliberately scrollable strips (the
+ * community showcase, the learn preview, the dashboard tables) each own an
+ * `overflow-x: auto` container and keep scrolling normally.
+ *
+ * This is a safety net, not a diagnosis: it stops the symptom, it does not
+ * find the element. If content ever appears cut off at the right edge rather
+ * than merely unscrollable, this is the first thing to disable while looking
+ * for the real cause.
+ */
+html {
+  overflow-x: clip;
+
+  /* Smooth in-page jumps; the reduced-motion block in motion.css forces auto. */
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: clip;
+
+  /* Belt and braces: nothing in the page flow may exceed the viewport. */
+  max-width: 100%;
+}
+
+/* In-page anchors (#work, #what-we-do…) clear the 64px sticky header. */
+section[id],
+[id].scroll-target {
+  scroll-margin-top: 5rem;
+}

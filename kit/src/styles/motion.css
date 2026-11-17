@@ -1,0 +1,293 @@
+/**
+ * Motion primitives (M-01 / M-02).
+ *
+ * The app previously used the tailwindcss-animate composable API
+ * (`animate-in fade-in zoom-in-95`) without that plugin installed, so every
+ * entrance animation compiled to nothing — the modal, download popover, tab
+ * panels, and accordion all appeared instantly. Rather than add the plugin
+ * for four effects, these are declared directly as Tailwind v4 `--animate-*`
+ * theme tokens, which generate `animate-<name>` utilities.
+ *
+ * Durations stay short (120–200ms) and easing is decelerating (ease-out) so
+ * entrances feel like they settle rather than arrive — matching the
+ * restrained, print-derived character of the rest of the interface.
+ */
+
+/**
+ * NOTE: declaring any key into the `--animate-*` namespace REPLACES
+ * Tailwind's built-in set rather than merging with it — verified by
+ * compiling with and without this block: `animate-spin` compiles on its own
+ * and goes dead as soon as this `@theme` exists. So `spin` is redeclared
+ * below to keep it available (the submission form's upload indicator uses
+ * it). `ping`, `pulse`, and `bounce` are deliberately not restored — nothing
+ * uses them, and this interface has no use for a pulsing element.
+ */
+@theme {
+  --animate-overlay-in: overlay-in 150ms ease-out;
+  --animate-dialog-in: dialog-in 200ms cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-popover-in: popover-in 120ms ease-out;
+  --animate-panel-in: panel-in 150ms ease-out;
+  --animate-accordion-down: accordion-down 200ms ease-out;
+  --animate-accordion-up: accordion-up 180ms ease-in;
+  --animate-spin: spin 1s linear infinite;
+
+  /* Page-level motion: a decelerating curve so things settle, never bounce. */
+  --ease-soft: cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-rise-in: rise-in 800ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  --animate-page-in: page-in 280ms ease-out backwards;
+  --animate-poster-swap: poster-swap 320ms cubic-bezier(0.16, 1, 0.3, 1);
+  --animate-venn-settle: venn-settle 900ms cubic-bezier(0.16, 1, 0.3, 1) backwards;
+  --animate-venn-fade: overlay-in 600ms ease-out backwards;
+
+  /* The About page's Ux tile hovers over the gap in the table, and its shadow
+     on the page below tightens and fades as it rises. One shared cycle. */
+  --animate-ux-float: ux-float 5s ease-in-out infinite;
+  --animate-ux-shadow: ux-shadow 5s ease-in-out infinite;
+
+  /* The About hero's scroll cue: a slow nod downward. */
+  --animate-scroll-cue: scroll-cue 2.4s ease-in-out infinite;
+}
+
+@keyframes scroll-cue {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(4px);
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes overlay-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes dialog-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes popover-in {
+  from {
+    opacity: 0;
+    transform: scale(0.97) translateY(-4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* `backwards` rather than `both`: the from-state holds through any delay, but
+   nothing is left forcing a transform on the element once it has settled. */
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Opacity only: a transform on the page wrapper would become the containing
+   block for fixed-position descendants. */
+@keyframes page-in {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes poster-swap {
+  from {
+    opacity: 0;
+    scale: 0.985;
+  }
+
+  to {
+    opacity: 1;
+    scale: 1;
+  }
+}
+
+@keyframes ux-float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-7%);
+  }
+}
+
+@keyframes ux-shadow {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+
+  50% {
+    opacity: 0.55;
+    transform: scaleX(0.82);
+  }
+}
+
+/* The Venn circles start pulled toward the centroid (offsets set per circle
+   with --venn-dx / --venn-dy) and settle outward to their drawn positions. */
+@keyframes venn-settle {
+  from {
+    opacity: 0;
+    transform: translate(var(--venn-dx), var(--venn-dy));
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(0, 0);
+  }
+}
+
+/**
+ * Scroll reveals. RevealObserver (client) marks below-the-fold targets
+ * data-reveal-state="hidden" after hydration and flips them to "shown" as they
+ * scroll into view. Nothing here applies until that attribute exists, so with
+ * JavaScript off, or with reduced motion (where the observer does nothing),
+ * every element simply renders in place.
+ *
+ * Put data-reveal on wrappers that have no transition of their own: this rule
+ * is unlayered, so it would override a transition-* utility on the same node.
+ * "fade" skips the lift; "static" leaves the element alone and only exposes
+ * the state to descendants (diagrams that animate their own parts).
+ */
+[data-reveal],
+[data-reveal-stagger] > * {
+  transition:
+    opacity 700ms var(--ease-soft),
+    transform 700ms var(--ease-soft);
+}
+
+[data-reveal][data-reveal-state="hidden"],
+[data-reveal-stagger][data-reveal-state="hidden"] > * {
+  opacity: 0;
+  transform: translateY(18px);
+}
+
+[data-reveal="fade"][data-reveal-state="hidden"] {
+  transform: none;
+}
+
+[data-reveal="static"][data-reveal-state="hidden"] {
+  opacity: 1;
+  transform: none;
+}
+
+/* About timeline spine: drawn down as the list scrolls past, only where the
+   browser supports scroll-driven animation. Elsewhere it is simply there. */
+@keyframes spine-grow {
+  from {
+    transform: scaleY(0);
+  }
+
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .timeline-spine {
+      transform-origin: top;
+      animation: spine-grow linear both;
+      animation-timeline: view();
+      animation-range: cover 5% cover 80%;
+    }
+  }
+}
+
+/* Radix exposes the measured content height as a custom property, which is
+   what makes a real height transition possible on an element whose natural
+   height is auto. */
+@keyframes accordion-down {
+  from {
+    height: 0;
+    opacity: 0;
+  }
+
+  to {
+    height: var(--radix-accordion-content-height);
+    opacity: 1;
+  }
+}
+
+@keyframes accordion-up {
+  from {
+    height: var(--radix-accordion-content-height);
+    opacity: 1;
+  }
+
+  to {
+    height: 0;
+    opacity: 0;
+  }
+}
+
+/**
+ * Reduced-motion safety (M-02, WCAG 2.3.3).
+ *
+ * Users who ask their OS for reduced motion get the end state immediately
+ * rather than the transition. Animations are collapsed to a near-zero
+ * duration instead of `none` so that animationend/transitionend listeners
+ * still fire and no state machine that depends on them can stall.
+ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    animation-delay: 0s !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+}

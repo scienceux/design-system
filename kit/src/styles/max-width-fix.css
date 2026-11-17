@@ -1,0 +1,73 @@
+/**
+ * Restores Tailwind v4's real max-w-* scale (D-18 fallout).
+ *
+ * D-18 deliberately defines a NAMED spacing scale in design/tokens.json
+ * (--spacing-xs … --spacing-9xl) so p-md, gap-lg etc. work alongside the
+ * numeric scale (p-4, gap-2). Tailwind v4 treats any named --spacing-<key>
+ * as an override for EVERY utility that draws from the spacing scale for
+ * named values — not just padding/margin/gap, but also max-w-<key>. Because
+ * this project's named spacing keys (xs, sm, md, lg, xl, 2xl…9xl) happen to
+ * reuse the exact vocabulary of Tailwind's built-in max-width scale, every
+ * max-w-<key> utility silently resolves to the project's small spacing
+ * value instead of Tailwind's real (much larger) container-width value —
+ * e.g. max-w-7xl compiled to `max-width: var(--spacing-7xl)` = 64px
+ * instead of the intended 80rem (1280px), collapsing every page container,
+ * prose column, and modal that uses the named max-w-* scale.
+ *
+ * Renaming the spacing token keys would fix this but breaks the D-18
+ * feature it collides with (p-md/gap-lg), so instead this file restores
+ * Tailwind's real max-width scale as plain, unlayered rules. Tailwind's own
+ * generated utilities live inside `@layer utilities`; per the CSS Cascade
+ * Layers spec, ANY unlayered rule unconditionally beats ANY layered rule
+ * regardless of source order or specificity, so these are guaranteed to win
+ * without needing `!important` or higher specificity — verified against
+ * the actual compiled output (`.max-w-7xl` lives in
+ * `@layer utilities`).
+ *
+ * Covers the full standard Tailwind max-width named scale, not just the
+ * keys currently used in the app, so adding a new max-w-<key> usage later
+ * doesn't silently reintroduce this bug.
+ */
+.max-w-xs {
+  max-width: 20rem;
+}
+
+.max-w-sm {
+  max-width: 24rem;
+}
+
+.max-w-md {
+  max-width: 28rem;
+}
+
+.max-w-lg {
+  max-width: 32rem;
+}
+
+.max-w-xl {
+  max-width: 36rem;
+}
+
+.max-w-2xl {
+  max-width: 42rem;
+}
+
+.max-w-3xl {
+  max-width: 48rem;
+}
+
+.max-w-4xl {
+  max-width: 56rem;
+}
+
+.max-w-5xl {
+  max-width: 64rem;
+}
+
+.max-w-6xl {
+  max-width: 72rem;
+}
+
+.max-w-7xl {
+  max-width: 80rem;
+}
