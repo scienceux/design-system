@@ -22,8 +22,8 @@ The class is the prefix plus the name, for example `bg-surface-page`, `text-text
 | `border-default` | border- | {color.neutral.900} #171717 | {color.neutral.700} #404040 |
 | `border-subtle` | border- | {color.neutral.200} #e5e5e5 | {color.neutral.800} #262626 |
 | `border-muted` | border- | {color.neutral.400} #a3a3a3 | {color.neutral.600} #525252 |
-| `action-primary` | bg- / text- / border- | {color.neutral.900} #171717 | {color.white} #ffffff |
-| `action-primary-content` | bg- / text- / border- | {color.white} #ffffff | {color.neutral.900} #171717 |
+| `action-primary` | bg- / text- / border- | {color.navy.DEFAULT} #26263A | {color.gold.DEFAULT} #FEB800 |
+| `action-primary-content` | bg- / text- / border- | {color.white} #ffffff | {color.navy.DEFAULT} #26263A |
 | `action-secondary` | bg- / text- / border- | {color.neutral.100} #f5f5f5 | {color.neutral.800} #262626 |
 | `action-secondary-content` | bg- / text- / border- | {color.neutral.900} #171717 | {color.neutral.200} #e5e5e5 |
 | `action-outline-content` | bg- / text- / border- | {color.neutral.900} #171717 | {color.neutral.50} #fafafa |
@@ -53,6 +53,8 @@ The class is the prefix plus the name, for example `bg-surface-page`, `text-text
 | `yellow` | 50 #fefce8, 100 #fef9c3, 200 #fef08a, 300 #fde047, 400 #facc15, 500 #eab308, 600 #ca8a04, 700 #a16207, 800 #854d0e, 900 #713f12, 950 #422006 |
 | `white` | #ffffff |
 | `black` | #000000 |
+| `navy` | DEFAULT #26263A, dark #34344F |
+| `gold` | DEFAULT #FEB800 |
 
 ## Type roles
 
@@ -103,4 +105,4 @@ Families: `font-sans` Work Sans, `font-serif` Source Serif 4, `font-mono` JetBra
 
 `shadow-sm` see tokens.json, `shadow-md` see tokens.json, `shadow-lg` see tokens.json, `shadow-xl` see tokens.json, `shadow-2xl` see tokens.json, `shadow-inner` see tokens.json
 
-Token counts: 162 global, 32 light, 32 dark.
+Token counts: 165 global, 32 light, 32 dark.

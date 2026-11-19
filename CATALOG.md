@@ -14,7 +14,7 @@ What exists, where it is, and how settled it is. `stable` means use as is. `draf
 | src/styles/motion.css | `animate-*` utilities and `data-reveal` scroll reveals. | stable, see note |
 | `eslint.config.mjs`, `stylelint.config.mjs` | Lint gates: no raw colours, no inline `style`. | stable |
 | `postcss.config.mjs` | Tailwind v4 PostCSS plugin. | stable |
-| `public/images/` | ScienceUX logos: with text (light and dark) and flask only. | stable |
+| `public/images/` | ScienceUX logos: with text (light and dark), flask only, and the flask-only monochrome mark. | stable |
 | `dependencies.json` | Packages, versions and npm scripts a project needs. | stable |
 
 Motion note: `motion.css` came from the Services site and still holds a few animations only that site uses (`venn-settle`, `venn-fade`, `ux-float`, `ux-shadow`, `poster-swap`, `scroll-cue`). The general ones are `overlay-in`, `dialog-in`, `popover-in`, `panel-in`, `accordion-down`, `accordion-up`, `spin`, `rise-in`, `page-in`.
