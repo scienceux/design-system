@@ -14,7 +14,7 @@ The before chart colours every band of the data. The after chart has a takeaway 
 
 1. **Title and notes state what you observe.** Describe the relationship in the data. Do not claim one variable causes another without other evidence.
 2. **Aim for clarity, not quantity.** Heavily overlapping points hide detail. Avoid overlap where you can. If you cannot, use an overlap strategy: https://data.europa.eu/apps/data-visualisation-guide/handling-overlap-in-scatter-plots
-3. **Colour is for a small subset.** Keep the rest of the points grey so the highlighted ones carry the takeaway.
+3. **Colour is for a small subset.** Keep the rest of the points grey so the highlighted ones carry the takeaway. One highlight colour only, taken from the ScienceUX tokens (see Colour).
 4. **Limit what the dots encode.** Pick one of colour, size (bubble chart) or direct label. Do not stack them.
 5. **Label only points that matter.** Outliers, benchmarks or clusters that support the takeaway. Nothing else gets a label.
 
@@ -22,13 +22,34 @@ The before chart colours every band of the data. The after chart has a takeaway 
 
 - Takeaway title above the chart, one line, bold.
 - One or two sentence subtitle that says what the pattern is and what to do about it.
-- Grey points for context, one highlight colour for the subset that matters.
+- Grey points for context, one highlight colour for the subset that matters (see Colour).
 - A circle or outline plus a short note around the highlighted group, instead of a legend.
 - A dashed reference line where there is a benchmark (here, 100% full), kept light.
 - Axis titles in plain words with units. Say when an axis is log scale.
 
+## Colour
+
+Michael drew the after chart before the ScienceUX colours existed, so its blue and greys are placeholders. Use the tokens instead. Never raw hex.
+
+| Job | Token | Light | Dark |
+|---|---|---|---|
+| Highlighted points, outline and its note | `action-primary` | navy #26263A | gold #FEB800 |
+| Context points | `text-muted` value (closest semantic grey) | neutral-500 #737373 | neutral-400 #a3a3a3 |
+| Annotation and axis text | `text-secondary` | neutral-600 | neutral-300 |
+| Gridlines | `border-subtle` | neutral-200 | neutral-800 |
+| Benchmark line (dashed) | `text-muted` | neutral-500 | neutral-400 |
+| Chart background | `surface-page` | neutral-50 | neutral-950 |
+
+- **One highlight, one colour.** `action-primary` flips from navy to gold with the theme, so the highlight stays strong on both. Do not use gold on a light background: it is too faint there.
+- **Do not use red, green or blue to code groups.** Michael's before chart did, and it is what the principles move away from. `feedback-*` colours only if the chart is literally about errors or success.
+- **Two groups to compare?** Highlight one, grey the other. If you truly need more, stop and ask before adding colours.
+
+## Type
+
+Title: `font-serif text-h4`. Subtitle and annotations: `font-sans text-body-sm`. Axis titles and tick labels: `font-sans text-body-xs`. Source line under the chart: `font-mono` caption, like other meta text in the system.
+
 ## Open questions
 
-- Highlight colour. Michael's after chart uses a blue that is not a ScienceUX token. Until a data colour is decided, use `action-primary` (navy) for the highlight and `neutral-400` for the rest. Do not add a new token without asking.
-- Fonts and stroke weights for charts are not set yet.
+- There is no semantic grey for chart marks, so context points borrow `text-muted`. If more charts need it, add `data-context` and `data-highlight` tokens (Light and Dark) to `kit/design/tokens.json`. Not done yet.
+- Check navy-on-grey contrast with Michael on a real chart before this moves from draft to stable.
 - The after chart was made in a slide or spreadsheet tool. There is no code version yet, so nothing in `kit/` changed.

@@ -4,7 +4,7 @@ Newest first. One line per change: what changed, and which site or person it cam
 
 ## 2026-11-27
 
-- Added `dataviz/` with the scatterplot guidance (draft), from Michael Lai's SCI-98. First chart pattern in the system. Highlight colour left open.
+- Added `dataviz/` with the scatterplot guidance (draft), from Michael Lai's SCI-98. First chart pattern in the system. Colour and type mapped to existing tokens: `action-primary` as the one highlight, greys for context.
 
 ## 2026-11-19
 
