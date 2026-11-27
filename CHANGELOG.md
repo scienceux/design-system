@@ -4,6 +4,7 @@ Newest first. One line per change: what changed, and which site or person it cam
 
 ## 2026-11-27
 
+- Added draft chart guidance from Michael Lai's tickets: bar and stacked bar (SCI-95), line (SCI-101), pie and donut (SCI-96), small multiples (SCI-97), bullet (SCI-99), data table (SCI-93), key metrics (SCI-94). Each has light and dark examples in ScienceUX colours (illustrative data). No token changes.
 - Added full `navy` and `gold` ramps (50 to 950) derived from the brand colours, and chart tokens: `data-highlight`, `data-context`, `data-reference`, `data-cat-1` to `data-cat-4` (with `chart-*` hues). Categorical set checked for colour-blind separation in light and dark. Also tinted all `neutral` steps toward brand navy at the same lightness (greys now carry a faint navy cast; contrast ratios within 0.1 of before). Feedback and the lime accent unchanged. Sites are behind until they take the new tokens. See `dataviz/colour.md`. Scatterplot guidance now shows the chart redrawn in these colours (light and dark SVGs, illustrative data).
 - Added `dataviz/` with the scatterplot guidance (draft), from Michael Lai's SCI-98. First chart pattern in the system. Colour and type mapped to existing tokens: `action-primary` as the one highlight, greys for context.
 

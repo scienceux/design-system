@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" role="img" aria-label="Line chart of visitors per hour, 2026 above 2025, peaking mid-afternoon.">
+<rect width="720" height="470" fill="#fafafd"/>
+<text x="16" y="34" font-family="'Source Serif 4',Georgia,serif" font-size="20" font-weight="500" fill="#16171c">Poster-row traffic rose steadily after lunch on both days</text>
+<text font-family="'Work Sans',system-ui,sans-serif" font-size="13" fill="#515158"><tspan x="16" y="56">Visitors per hour at the poster rows. 2026 in colour, 2025 for comparison.</tspan></text>
+<line x1="64" x2="690" y1="400.0" y2="400.0" stroke="#e4e4ec"/><text x="58" y="404.0" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#515158">0</text>
+<line x1="64" x2="690" y1="303.33333333333337" y2="303.33333333333337" stroke="#e4e4ec"/><text x="58" y="307.33333333333337" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#515158">80</text>
+<line x1="64" x2="690" y1="206.66666666666669" y2="206.66666666666669" stroke="#e4e4ec"/><text x="58" y="210.66666666666669" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#515158">160</text>
+<line x1="64" x2="690" y1="110.0" y2="110.0" stroke="#e4e4ec"/><text x="58" y="114.0" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#515158">240</text>
+<text x="70.0" y="420" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#515158">9:00</text>
+<text x="212.5" y="420" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#515158">11:00</text>
+<text x="355.0" y="420" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#515158">13:00</text>
+<text x="497.5" y="420" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#515158">15:00</text>
+<text x="640.0" y="420" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#515158">17:00</text>
+<polyline points="70.0,351.7 141.2,315.4 212.5,285.2 283.8,267.1 355.0,291.2 426.2,255.0 497.5,242.9 568.8,279.2 640.0,327.5" fill="none" stroke="#9898cf" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70.0,333.5 141.2,285.2 212.5,242.9 283.8,206.7 355.0,230.8 426.2,170.4 497.5,140.2 568.8,194.6 640.0,285.2" fill="none" stroke="#26263A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70.0" cy="333.5" r="3.5" fill="#26263A" stroke="#fafafd" stroke-width="1.5"/>
+<circle cx="141.2" cy="285.2" r="3.5" fill="#26263A" stroke="#fafafd" stroke-width="1.5"/>
+<circle cx="212.5" cy="242.9" r="3.5" fill="#26263A" stroke="#fafafd" stroke-width="1.5"/>
+<circle cx="283.8" cy="206.7" r="3.5" fill="#26263A" stroke="#fafafd" stroke-width="1.5"/>
+<circle cx="355.0" cy="230.8" r="3.5" fill="#26263A" stroke="#fafafd" stroke-width="1.5"/>
+<circle cx="426.2" cy="170.4" r="3.5" fill="#26263A" stroke="#fafafd" stroke-width="1.5"/>
+<circle cx="497.5" cy="140.2" r="3.5" fill="#26263A" stroke="#fafafd" stroke-width="1.5"/>
+<circle cx="568.8" cy="194.6" r="3.5" fill="#26263A" stroke="#fafafd" stroke-width="1.5"/>
+<circle cx="640.0" cy="285.2" r="3.5" fill="#26263A" stroke="#fafafd" stroke-width="1.5"/>
+<text x="648.0" y="289.20833333333337" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#16171c">2026</text>
+<text x="648.0" y="331.5" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="400" fill="#515158">2025</text>
+<text x="497.5" y="128.20833333333331" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#16171c">215 at 15:00</text>
+<text x="16" y="458" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" fill="#515158">Illustrative data</text>
+</svg>

@@ -85,6 +85,13 @@ Design guidance for charts. Docs and images only, no code in `kit/` yet. The cha
 |---|---|---|
 | `dataviz/colour.md` | Chart colour: emphasis, context, categorical and sequential, with the checks that were run. Tokens `data-*`, `chart-*` and the navy and gold ramps. | draft |
 | `dataviz/scatterplot.md` | When to use a scatterplot, five principles, anatomy, before and after example. From Michael Lai (SCI-98). | draft |
+| `dataviz/bar-chart.md` | Bar and stacked bar (stacked for totals, dot plot for gaps). SCI-95. Principles, anatomy, example in ScienceUX colours. From Michael Lai. | draft |
+| `dataviz/line-chart.md` | Line chart. SCI-101. Principles, anatomy, example in ScienceUX colours. From Michael Lai. | draft |
+| `dataviz/pie-chart.md` | Pie and donut. SCI-96. Principles, anatomy, example in ScienceUX colours. From Michael Lai. | draft |
+| `dataviz/small-multiples.md` | Small multiples. SCI-97. Principles, anatomy, example in ScienceUX colours. From Michael Lai. | draft |
+| `dataviz/bullet-chart.md` | Bullet chart. SCI-99. Principles, anatomy, example in ScienceUX colours. From Michael Lai. | draft |
+| `dataviz/data-table.md` | Data table. SCI-93. Principles, anatomy, example in ScienceUX colours. From Michael Lai. | draft |
+| `dataviz/key-metrics.md` | Key metric cards. SCI-94. Principles, anatomy, example in ScienceUX colours. From Michael Lai. | draft |
 
 ## Not in the system yet
 
