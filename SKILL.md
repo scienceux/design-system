@@ -13,10 +13,11 @@ This folder is the single master copy of the design system. Sites copy from it; 
 | `CATALOG.md` | Every component and pattern, its props and its status. Read it before writing any UI. |
 | `kit/` | Files laid out exactly as they sit in a project. Copy paths across unchanged. |
 | `patterns/` | Reference implementations that carry site content (contact, header, footer, root layout). Adapt, do not copy blindly. |
+| `dataviz/` | Chart guidance, one file per chart type, with before and after images. Draft. Read it before making or reviewing a chart. |
 | `scripts/check.mjs` | Regenerates `TOKENS.md` and checks the system. Run after every change to this folder. |
 | `CHANGELOG.md` | What changed and when. |
 
-The system covers websites only for now. If asked for slides, documents, posters or graphics in the ScienceUX style, say that the system does not cover that yet and ask how to proceed. Do not invent a look for them.
+The system covers websites, plus draft chart guidance in `dataviz/`. If asked for slides, documents, posters or other graphics in the ScienceUX style, say that the system does not cover that yet and ask how to proceed. Do not invent a look for them.
 
 ## Rules that always apply
 

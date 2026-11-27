@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" role="img" aria-label="Table of data sources and reliability; badge scans, hand clickers and head counts rated high.">
+<rect width="720" height="470" fill="#fafafd"/>
+<text x="16" y="34" font-family="'Source Serif 4',Georgia,serif" font-size="20" font-weight="500" fill="#16171c">Three of six data sources are fully reliable</text>
+<text font-family="'Work Sans',system-ui,sans-serif" font-size="13" fill="#515158"><tspan x="16" y="56">Data sources collected at the congress, and how far to trust each.</tspan></text>
+<text x="16" y="100" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="600" fill="#515158">Instrument</text>
+<text x="200" y="100" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="600" fill="#515158">Measured</text>
+<text x="430" y="100" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="600" fill="#515158">Reliability</text>
+<text x="610" y="100" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="600" fill="#515158">Alternative</text>
+<line x1="16" x2="704" y1="110" y2="110" stroke="#515158"/>
+<text x="16" y="138" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#16171c">Badge scans</text>
+<text x="200" y="138" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">Who was on site</text>
+<text x="430" y="138" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">High</text>
+<text x="610" y="138" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">None</text>
+<line x1="16" x2="704" y1="152" y2="152" stroke="#e4e4ec"/>
+<text x="16" y="178" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#16171c">Hand clickers</text>
+<text x="200" y="178" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">Poster-row visitors</text>
+<text x="430" y="178" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">High</text>
+<text x="610" y="178" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">None</text>
+<line x1="16" x2="704" y1="192" y2="192" stroke="#e4e4ec"/>
+<text x="16" y="218" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#16171c">Head counts</text>
+<text x="200" y="218" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">Session participants</text>
+<text x="430" y="218" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">High</text>
+<text x="610" y="218" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">None</text>
+<line x1="16" x2="704" y1="232" y2="232" stroke="#e4e4ec"/>
+<text x="16" y="258" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#16171c">Door counter</text>
+<text x="200" y="258" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">Exhibit hall entries</text>
+<text x="430" y="258" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">Acceptable</text>
+<text x="610" y="258" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">Badge scans</text>
+<line x1="16" x2="704" y1="272" y2="272" stroke="#e4e4ec"/>
+<text x="16" y="298" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#16171c">Sensor mesh</text>
+<text x="200" y="298" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">Poster-row crossings</text>
+<text x="430" y="298" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">Acceptable</text>
+<text x="610" y="298" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">Hand clickers</text>
+<line x1="16" x2="704" y1="312" y2="312" stroke="#e4e4ec"/>
+<text x="16" y="338" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#16171c">Booth camera</text>
+<text x="200" y="338" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">Booth participants</text>
+<text x="430" y="338" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#26263A">Unacceptable</text>
+<text x="610" y="338" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">Hand clickers</text>
+<rect x="8" y="321" width="3" height="24" fill="#FEB800"/>
+<line x1="16" x2="704" y1="352" y2="352" stroke="#e4e4ec"/>
+<text x="16" y="420" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#26263A">Booth camera counted about a quarter of the crowd the hand clickers did (22 vs 132).</text>
+<text x="16" y="458" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" fill="#515158">Illustrative data</text>
+</svg>

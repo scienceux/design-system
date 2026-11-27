@@ -77,8 +77,25 @@ BetterPoster still uses an older, simpler contact page (page plus form, no dialo
 
 To swap: navigation, footer and social links come from `@/lib/site`; the analytics components in `layout.tsx`. Draft because BetterPoster's header and footer differ and the two have not been reconciled.
 
+## Data visualisation (`dataviz/`)
+
+Design guidance for charts. Docs and images only, no code in `kit/` yet. The chart colour tokens are in `kit/design/tokens.json`.
+
+| File | What it covers | Status |
+|---|---|---|
+| `dataviz/colour.md` | Chart colour: emphasis, context, categorical and sequential, with the checks that were run. Tokens `data-*`, `chart-*` and the navy and gold ramps. | draft |
+| `dataviz/scatterplot.md` | When to use a scatterplot, five principles, anatomy, before and after example. From Michael Lai (SCI-98). | draft |
+| `dataviz/bar-chart.md` | Bar and stacked bar (stacked for totals, dot plot for gaps). SCI-95. Principles, anatomy, example in ScienceUX colours. From Michael Lai. | draft |
+| `dataviz/line-chart.md` | Line chart. SCI-101. Principles, anatomy, example in ScienceUX colours. From Michael Lai. | draft |
+| `dataviz/pie-chart.md` | Pie and donut. SCI-96. Principles, anatomy, example in ScienceUX colours. From Michael Lai. | draft |
+| `dataviz/small-multiples.md` | Small multiples. SCI-97. Principles, anatomy, example in ScienceUX colours. From Michael Lai. | draft |
+| `dataviz/bullet-chart.md` | Bullet chart. SCI-99. Principles, anatomy, example in ScienceUX colours. From Michael Lai. | draft |
+| `dataviz/data-table.md` | Data table. SCI-93. Principles, anatomy, example in ScienceUX colours. From Michael Lai. | draft |
+| `dataviz/key-metrics.md` | Key metric cards. SCI-94. Principles, anatomy, example in ScienceUX colours. From Michael Lai. | draft |
+
 ## Not in the system yet
 
 - BetterPoster's file upload dropzone and its `/dev/tokens` preview page.
 - The Services site's marketing components (tier card, project card, quote block, FAQ section and others in `src/components/marketing/`). They are site-specific until a second site needs them.
-- Anything that is not a website: slides, documents, posters, graphics.
+- Anything that is not a website or a chart: slides, documents, posters, other graphics.
+- Other chart types from Michael's list (bar and stacked bar, line, pie and donut, small multiples, bullet chart, data table, key metric, Likert).

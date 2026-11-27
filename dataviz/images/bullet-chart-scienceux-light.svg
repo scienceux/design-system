@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" role="img" aria-label="Bullet chart: average attendance against room capacity for four sessions.">
+<rect width="720" height="470" fill="#fafafd"/>
+<text x="16" y="34" font-family="'Source Serif 4',Georgia,serif" font-size="20" font-weight="500" fill="#16171c">Variceal bleeding had the smallest room but the most people</text>
+<text font-family="'Work Sans',system-ui,sans-serif" font-size="13" fill="#515158"><tspan x="16" y="56">Average attendance against room capacity. Bar = average attendance,</tspan><tspan x="16" dy="18">tick = room capacity, grey band = within 80% of capacity.</tspan></text>
+<text x="16" y="154" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#16171c">Variceal bleeding</text>
+<rect x="210" y="134" width="126" height="32" fill="#e4e4ec"/>
+<rect x="210" y="144" width="430.5" height="12" fill="#FEB800"/>
+<line x1="367.5" x2="367.5" y1="136" y2="164" stroke="#16171c" stroke-width="3"/>
+<text x="648.5" y="154" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#16171c">41</text>
+<text x="16" y="216" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">Basic science wet lab</text>
+<rect x="210" y="196" width="252" height="32" fill="#e4e4ec"/>
+<rect x="210" y="206" width="399.0" height="12" fill="#9898cf"/>
+<line x1="525.0" x2="525.0" y1="198" y2="226" stroke="#16171c" stroke-width="3"/>
+<text x="617.0" y="216" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="400" fill="#16171c">38</text>
+<text x="16" y="278" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">Liver and spleen elastography</text>
+<rect x="210" y="258" width="168" height="32" fill="#e4e4ec"/>
+<rect x="210" y="268" width="325.5" height="12" fill="#9898cf"/>
+<line x1="420.0" x2="420.0" y1="260" y2="288" stroke="#16171c" stroke-width="3"/>
+<text x="543.5" y="278" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="400" fill="#16171c">31</text>
+<text x="16" y="340" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">Liver haemodynamics</text>
+<rect x="210" y="320" width="168" height="32" fill="#e4e4ec"/>
+<rect x="210" y="330" width="273.0" height="12" fill="#9898cf"/>
+<line x1="420.0" x2="420.0" y1="322" y2="350" stroke="#16171c" stroke-width="3"/>
+<text x="491.0" y="340" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="400" fill="#16171c">26</text>
+<text x="210.0" y="430" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#515158">0</text>
+<text x="315.0" y="430" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#515158">10</text>
+<text x="420.0" y="430" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#515158">20</text>
+<text x="525.0" y="430" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#515158">30</text>
+<text x="630.0" y="430" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#515158">40</text>
+<text x="16" y="458" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" fill="#515158">Illustrative data</text>
+</svg>
