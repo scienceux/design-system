@@ -77,8 +77,17 @@ BetterPoster still uses an older, simpler contact page (page plus form, no dialo
 
 To swap: navigation, footer and social links come from `@/lib/site`; the analytics components in `layout.tsx`. Draft because BetterPoster's header and footer differ and the two have not been reconciled.
 
+## Data visualisation (`dataviz/`)
+
+Design guidance for charts. Docs and images only, no code in `kit/` yet.
+
+| File | What it covers | Status |
+|---|---|---|
+| `dataviz/scatterplot.md` | When to use a scatterplot, five principles, anatomy, before and after example. From Michael Lai (SCI-98). | draft |
+
 ## Not in the system yet
 
 - BetterPoster's file upload dropzone and its `/dev/tokens` preview page.
 - The Services site's marketing components (tier card, project card, quote block, FAQ section and others in `src/components/marketing/`). They are site-specific until a second site needs them.
-- Anything that is not a website: slides, documents, posters, graphics.
+- Anything that is not a website or a chart: slides, documents, posters, other graphics.
+- Other chart types from Michael's list (bar and stacked bar, line, pie and donut, small multiples, bullet chart, data table, key metric, Likert).

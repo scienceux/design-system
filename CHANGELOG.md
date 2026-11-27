@@ -2,6 +2,10 @@
 
 Newest first. One line per change: what changed, and which site or person it came from.
 
+## 2026-11-27
+
+- Added `dataviz/` with the scatterplot guidance (draft), from Michael Lai's SCI-98. First chart pattern in the system. Highlight colour left open.
+
 ## 2026-11-19
 
 - Added the `navy` (#26263A, with a lifted `dark` #34344F for the dark theme) and `gold` (#FEB800) brand colours, from the ScienceUX logo/claude.ai design system. `action-primary`/`action-primary-content` now use navy-on-white in light mode and gold-on-navy in dark mode, replacing the former neutral black/white.
