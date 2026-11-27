@@ -40,6 +40,13 @@ The class is the prefix plus the name, for example `bg-surface-page`, `text-text
 | `feedback-info` | text- / bg- / border- | {color.blue.700} #1d4ed8 | {color.blue.400} #60a5fa |
 | `feedback-info-surface` | text- / bg- / border- | {color.blue.50} #eff6ff | {color.blue.950} #172554 |
 | `feedback-info-border` | text- / bg- / border- | {color.blue.200} #bfdbfe | {color.blue.800} #1e40af |
+| `data-highlight` |  | {color.navy.DEFAULT} #26263A | {color.gold.DEFAULT} #FEB800 |
+| `data-context` |  | {color.navy.400} #9898cf | {color.navy.600} #5d5a9a |
+| `data-reference` |  | {color.navy.500} #7978b7 | {color.navy.400} #9898cf |
+| `data-cat-1` |  | {color.chart.blue.light} #5460b3 | {color.chart.blue.dark} #7684da |
+| `data-cat-2` |  | {color.chart.amber.light} #ce9200 | {color.chart.amber.dark} #cd9200 |
+| `data-cat-3` |  | {color.chart.teal.light} #009a9b | {color.chart.teal.dark} #21adad |
+| `data-cat-4` |  | {color.chart.rust.light} #c9593d | {color.chart.rust.dark} #da6f54 |
 
 ## Palette (only when no semantic colour fits, for example hover steps)
 
@@ -53,8 +60,9 @@ The class is the prefix plus the name, for example `bg-surface-page`, `text-text
 | `yellow` | 50 #fefce8, 100 #fef9c3, 200 #fef08a, 300 #fde047, 400 #facc15, 500 #eab308, 600 #ca8a04, 700 #a16207, 800 #854d0e, 900 #713f12, 950 #422006 |
 | `white` | #ffffff |
 | `black` | #000000 |
-| `navy` | DEFAULT #26263A, dark #34344F |
-| `gold` | DEFAULT #FEB800 |
+| `navy` | 50 #f6f6fc, 100 #e9eaf7, 200 #d4d5ef, 300 #b8b9e3, 400 #9898cf, 500 #7978b7, 600 #5d5a9a, 700 #484677, 800 {color.navy.dark}, 900 {color.navy.DEFAULT}, 950 #171626, DEFAULT #26263A, dark #34344F |
+| `gold` | 50 #fff8e6, 100 #ffeec3, 200 #ffe092, 300 #ffcf60, 400 #ffc237, 500 {color.gold.DEFAULT}, 600 #d99507, 700 #af7100, 800 #82510d, 900 #5d390f, 950 #3a230c, DEFAULT #FEB800 |
+| `chart` | blue #5460b3, blue #7684da, amber #ce9200, amber #cd9200, teal #009a9b, teal #21adad, rust #c9593d, rust #da6f54 |
 
 ## Type roles
 
@@ -105,4 +113,4 @@ Families: `font-sans` Work Sans, `font-serif` Source Serif 4, `font-mono` JetBra
 
 `shadow-sm` see tokens.json, `shadow-md` see tokens.json, `shadow-lg` see tokens.json, `shadow-xl` see tokens.json, `shadow-2xl` see tokens.json, `shadow-inner` see tokens.json
 
-Token counts: 165 global, 32 light, 32 dark.
+Token counts: 195 global, 39 light, 39 dark.

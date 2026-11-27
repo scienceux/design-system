@@ -4,6 +4,7 @@ Newest first. One line per change: what changed, and which site or person it cam
 
 ## 2026-11-27
 
+- Added full `navy` and `gold` ramps (50 to 950) derived from the brand colours, and chart tokens: `data-highlight`, `data-context`, `data-reference`, `data-cat-1` to `data-cat-4` (with `chart-*` hues). Categorical set checked for colour-blind separation in light and dark. Neutrals, feedback and the lime accent unchanged. See `dataviz/colour.md`.
 - Added `dataviz/` with the scatterplot guidance (draft), from Michael Lai's SCI-98. First chart pattern in the system. Colour and type mapped to existing tokens: `action-primary` as the one highlight, greys for context.
 
 ## 2026-11-19

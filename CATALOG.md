@@ -79,10 +79,11 @@ To swap: navigation, footer and social links come from `@/lib/site`; the analyti
 
 ## Data visualisation (`dataviz/`)
 
-Design guidance for charts. Docs and images only, no code in `kit/` yet.
+Design guidance for charts. Docs and images only, no code in `kit/` yet. The chart colour tokens are in `kit/design/tokens.json`.
 
 | File | What it covers | Status |
 |---|---|---|
+| `dataviz/colour.md` | Chart colour: emphasis, context, categorical and sequential, with the checks that were run. Tokens `data-*`, `chart-*` and the navy and gold ramps. | draft |
 | `dataviz/scatterplot.md` | When to use a scatterplot, five principles, anatomy, before and after example. From Michael Lai (SCI-98). | draft |
 
 ## Not in the system yet
