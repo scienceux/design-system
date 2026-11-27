@@ -8,26 +8,26 @@ The class is the prefix plus the name, for example `bg-surface-page`, `text-text
 
 | Name | Use with | Light | Dark |
 |---|---|---|---|
-| `text-primary` | text- | {color.neutral.900} #171717 | {color.neutral.50} #fafafa |
-| `text-body` | text- | {color.neutral.700} #404040 | {color.neutral.200} #e5e5e5 |
-| `text-secondary` | text- | {color.neutral.600} #525252 | {color.neutral.300} #d4d4d4 |
-| `text-muted` | text- | {color.neutral.500} #737373 | {color.neutral.400} #a3a3a3 |
-| `text-link` | text- | {color.neutral.900} #171717 | {color.neutral.50} #fafafa |
-| `text-on-primary` | text- | {color.white} #ffffff | {color.neutral.100} #f5f5f5 |
-| `surface-page` | bg- | {color.neutral.50} #fafafa | {color.neutral.950} #0a0a0a |
-| `surface-muted` | bg- | {color.neutral.200} #e5e5e5 | {color.neutral.800} #262626 |
-| `surface-subtle` | bg- | {color.neutral.50} #fafafa | {color.neutral.900} #171717 |
-| `surface-inverse` | bg- | {color.neutral.950} #0a0a0a | {color.neutral.900} #171717 |
-| `surface-elevated` | bg- | {color.white} #ffffff | {color.neutral.800} #262626 |
-| `border-default` | border- | {color.neutral.900} #171717 | {color.neutral.700} #404040 |
-| `border-subtle` | border- | {color.neutral.200} #e5e5e5 | {color.neutral.800} #262626 |
-| `border-muted` | border- | {color.neutral.400} #a3a3a3 | {color.neutral.600} #525252 |
+| `text-primary` | text- | {color.neutral.900} #16171c | {color.neutral.50} #fafafd |
+| `text-body` | text- | {color.neutral.700} #3f3f45 | {color.neutral.200} #e4e4ec |
+| `text-secondary` | text- | {color.neutral.600} #515158 | {color.neutral.300} #d3d3db |
+| `text-muted` | text- | {color.neutral.500} #727279 | {color.neutral.400} #a2a2a9 |
+| `text-link` | text- | {color.neutral.900} #16171c | {color.neutral.50} #fafafd |
+| `text-on-primary` | text- | {color.white} #ffffff | {color.neutral.100} #f4f4fc |
+| `surface-page` | bg- | {color.neutral.50} #fafafd | {color.neutral.950} #0a0a0c |
+| `surface-muted` | bg- | {color.neutral.200} #e4e4ec | {color.neutral.800} #25262b |
+| `surface-subtle` | bg- | {color.neutral.50} #fafafd | {color.neutral.900} #16171c |
+| `surface-inverse` | bg- | {color.neutral.950} #0a0a0c | {color.neutral.900} #16171c |
+| `surface-elevated` | bg- | {color.white} #ffffff | {color.neutral.800} #25262b |
+| `border-default` | border- | {color.neutral.900} #16171c | {color.neutral.700} #3f3f45 |
+| `border-subtle` | border- | {color.neutral.200} #e4e4ec | {color.neutral.800} #25262b |
+| `border-muted` | border- | {color.neutral.400} #a2a2a9 | {color.neutral.600} #515158 |
 | `action-primary` | bg- / text- / border- | {color.navy.DEFAULT} #26263A | {color.gold.DEFAULT} #FEB800 |
 | `action-primary-content` | bg- / text- / border- | {color.white} #ffffff | {color.navy.DEFAULT} #26263A |
-| `action-secondary` | bg- / text- / border- | {color.neutral.100} #f5f5f5 | {color.neutral.800} #262626 |
-| `action-secondary-content` | bg- / text- / border- | {color.neutral.900} #171717 | {color.neutral.200} #e5e5e5 |
-| `action-outline-content` | bg- / text- / border- | {color.neutral.900} #171717 | {color.neutral.50} #fafafa |
-| `action-outline-border` | bg- / text- / border- | {color.neutral.900} #171717 | {color.neutral.700} #404040 |
+| `action-secondary` | bg- / text- / border- | {color.neutral.100} #f4f4fc | {color.neutral.800} #25262b |
+| `action-secondary-content` | bg- / text- / border- | {color.neutral.900} #16171c | {color.neutral.200} #e4e4ec |
+| `action-outline-content` | bg- / text- / border- | {color.neutral.900} #16171c | {color.neutral.50} #fafafd |
+| `action-outline-border` | bg- / text- / border- | {color.neutral.900} #16171c | {color.neutral.700} #3f3f45 |
 | `feedback-success` | text- / bg- / border- | {color.green.700} #15803d | {color.green.400} #4ade80 |
 | `feedback-success-surface` | text- / bg- / border- | {color.green.50} #f0fdf4 | {color.green.950} #052e16 |
 | `feedback-success-border` | text- / bg- / border- | {color.green.200} #bbf7d0 | {color.green.800} #166534 |
@@ -52,7 +52,7 @@ The class is the prefix plus the name, for example `bg-surface-page`, `text-text
 
 | Family | Steps |
 |---|---|
-| `neutral` | 50 #fafafa, 100 #f5f5f5, 200 #e5e5e5, 300 #d4d4d4, 400 #a3a3a3, 500 #737373, 600 #525252, 700 #404040, 800 #262626, 900 #171717, 950 #0a0a0a |
+| `neutral` | 50 #fafafd, 100 #f4f4fc, 200 #e4e4ec, 300 #d3d3db, 400 #a2a2a9, 500 #727279, 600 #515158, 700 #3f3f45, 800 #25262b, 900 #16171c, 950 #0a0a0c |
 | `red` | 50 #fef2f2, 100 #fee2e2, 200 #fecaca, 300 #fca5a5, 400 #f87171, 500 #ef4444, 600 #dc2626, 700 #b91c1c, 800 #991b1b, 900 #7f1d1d, 950 #450a0a |
 | `blue` | 50 #eff6ff, 100 #dbeafe, 200 #bfdbfe, 300 #93c5fd, 400 #60a5fa, 500 #3b82f6, 600 #2563eb, 700 #1d4ed8, 800 #1e40af, 900 #1e3a8a, 950 #172554 |
 | `green` | 50 #f0fdf4, 100 #dcfce7, 200 #bbf7d0, 300 #86efac, 400 #4ade80, 500 #22c55e, 600 #16a34a, 700 #15803d, 800 #166534, 900 #14532d, 950 #052e16 |

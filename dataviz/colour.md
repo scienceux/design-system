@@ -42,4 +42,5 @@ Run with the dataviz validator (OKLab colour difference, colour-blind simulation
 
 - **Diverging scale** (above and below a benchmark). Likely gold on one arm, navy on the other, with a grey middle. Needs checking before it goes in.
 - **Status colours** (good, warning, error) already exist as `feedback-*`. Chart states should reuse them with an icon and label, not new colours.
-- **Neutrals and the rest of the palette** are unchanged. They are plain greys. Giving them a navy tint would change every site, so it is a separate decision.
+- **Neutrals** are now tinted toward the brand navy (same lightness as before, so contrast is unchanged). Sites pick this up when they next take the design system.
+- **Feedback colours and lime** are unchanged.
