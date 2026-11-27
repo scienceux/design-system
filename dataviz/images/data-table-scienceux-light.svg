@@ -36,7 +36,7 @@
 <text x="200" y="338" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">Booth participants</text>
 <text x="430" y="338" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#26263A">Unacceptable</text>
 <text x="610" y="338" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">Hand clickers</text>
-<rect x="8" y="321" width="3" height="24" fill="#26263A"/>
+<rect x="8" y="321" width="3" height="24" fill="#FEB800"/>
 <line x1="16" x2="704" y1="352" y2="352" stroke="#e4e4ec"/>
 <text x="16" y="420" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#26263A">Booth camera counted about a quarter of the crowd the hand clickers did (22 vs 132).</text>
 <text x="16" y="458" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" fill="#515158">Illustrative data</text>

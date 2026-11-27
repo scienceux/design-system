@@ -2,39 +2,39 @@
 <rect width="720" height="470" fill="#fafafd"/>
 <text x="16" y="34" font-family="'Source Serif 4',Georgia,serif" font-size="20" font-weight="500" fill="#16171c">Attendance peaked midweek, and members were over half of it</text>
 <text font-family="'Work Sans',system-ui,sans-serif" font-size="13" fill="#515158"><tspan x="16" y="56">Delegates on site per day, by membership. Members shown in colour.</tspan></text>
-<rect x="70" y="291.9090909090909" width="70" height="108.0909090909091" fill="#26263A"/>
+<rect x="70" y="291.9090909090909" width="70" height="108.0909090909091" fill="#FEB800"/>
 <rect x="70" y="205.5454545454545" width="70" height="84.36363636363636" fill="#9898cf" rx="4"/>
-<text x="105.0" y="349.95454545454544" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="500" fill="#fafafd">820</text>
+<text x="105.0" y="349.95454545454544" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#26263A">820</text>
 <text x="105.0" y="251.7272727272727" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="400" fill="#16171c">640</text>
 <text x="105.0" y="420" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="400" fill="#515158">Mon</text>
 <text x="105.0" y="197.5454545454545" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#16171c">1,460</text>
-<rect x="196" y="262.9090909090909" width="70" height="137.0909090909091" fill="#26263A"/>
+<rect x="196" y="262.9090909090909" width="70" height="137.0909090909091" fill="#FEB800"/>
 <rect x="196" y="140.95454545454544" width="70" height="119.95454545454545" fill="#9898cf" rx="4"/>
-<text x="231.0" y="335.45454545454544" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="500" fill="#fafafd">1,040</text>
+<text x="231.0" y="335.45454545454544" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#26263A">1,040</text>
 <text x="231.0" y="204.93181818181816" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="400" fill="#16171c">910</text>
 <text x="231.0" y="420" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="400" fill="#515158">Tue</text>
 <text x="231.0" y="132.95454545454544" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#16171c">1,950</text>
-<rect x="322" y="251.04545454545453" width="70" height="148.95454545454547" fill="#26263A"/>
+<rect x="322" y="251.04545454545453" width="70" height="148.95454545454547" fill="#FEB800"/>
 <rect x="322" y="115.90909090909088" width="70" height="133.13636363636365" fill="#9898cf" rx="4"/>
-<text x="357.0" y="329.52272727272725" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="500" fill="#fafafd">1,130</text>
+<text x="357.0" y="329.52272727272725" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#26263A">1,130</text>
 <text x="357.0" y="186.4772727272727" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="400" fill="#16171c">1,010</text>
 <text x="357.0" y="420" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="400" fill="#515158">Wed</text>
 <text x="357.0" y="107.90909090909088" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#16171c">2,140</text>
-<rect x="448" y="270.8181818181818" width="70" height="129.1818181818182" fill="#26263A"/>
+<rect x="448" y="270.8181818181818" width="70" height="129.1818181818182" fill="#FEB800"/>
 <rect x="448" y="154.13636363636363" width="70" height="114.68181818181817" fill="#9898cf" rx="4"/>
-<text x="483.0" y="339.4090909090909" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="500" fill="#fafafd">980</text>
+<text x="483.0" y="339.4090909090909" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#26263A">980</text>
 <text x="483.0" y="215.47727272727272" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="400" fill="#16171c">870</text>
 <text x="483.0" y="420" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="400" fill="#515158">Thu</text>
 <text x="483.0" y="146.13636363636363" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#16171c">1,850</text>
-<rect x="574" y="319.5909090909091" width="70" height="80.4090909090909" fill="#26263A"/>
+<rect x="574" y="319.5909090909091" width="70" height="80.4090909090909" fill="#FEB800"/>
 <rect x="574" y="262.22727272727275" width="70" height="55.36363636363637" fill="#9898cf" rx="4"/>
-<text x="609.0" y="363.79545454545456" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="500" fill="#fafafd">610</text>
+<text x="609.0" y="363.79545454545456" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#26263A">610</text>
 <text x="609.0" y="293.90909090909093" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="400" fill="#16171c">420</text>
 <text x="609.0" y="420" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="400" fill="#515158">Fri</text>
 <text x="609.0" y="254.22727272727275" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#16171c">1,030</text>
 <line x1="56" x2="704" y1="400" y2="400" stroke="#e4e4ec"/>
-<text x="470" y="86" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#26263A">Members</text>
+<text x="470" y="86" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#16171c">Members</text>
 <text x="578" y="86" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="400" fill="#515158">Non-members</text>
-<rect x="452" y="77" width="10" height="10" fill="#26263A"/><rect x="560" y="77" width="10" height="10" fill="#9898cf"/>
+<rect x="452" y="77" width="10" height="10" fill="#FEB800"/><rect x="560" y="77" width="10" height="10" fill="#9898cf"/>
 <text x="16" y="458" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" fill="#515158">Illustrative data</text>
 </svg>

@@ -6,7 +6,7 @@ Status: draft. Every colour here comes from the brand navy (#26263A) and gold (#
 
 | Job | What it shows | Tokens |
 |---|---|---|
-| Emphasis | The one thing the chart is about | `data-highlight` (navy on light, gold on dark) |
+| Emphasis | The one thing the chart is about | `data-accent` (gold, as fills and markers) with `data-highlight` (navy on light, gold on dark) for lines and text |
 | Context | Everything else | `data-context`, `data-reference` for benchmark lines |
 | Identity (categorical) | Which group, when groups really must be told apart | `data-cat-1` to `data-cat-4`, used in order, never skipped |
 | Magnitude (sequential) | How much | The `navy` ramp, 100 (low) to 700 (high), one hue only |
@@ -33,6 +33,7 @@ Run with the dataviz validator (OKLab colour difference, colour-blind simulation
 
 ## Rules
 
+- **Every chart carries some gold (`data-accent`).** Light charts are otherwise all navy and violet-grey. Put gold on the thing the chart is about, as a fill or marker: bars, slices, dots, a card stripe, a row marker. On light, keep navy for text and lines, and give gold marks a navy outline or sit them beside navy text, because gold is only 1.6:1 on the page. Never gold text or thin gold lines on light. On dark, `data-highlight` is already gold.
 - **Scatter, bubble, map and small multiples use slots 1 to 3 only.** Four colours do not stay distinguishable when any two can sit side by side.
 - **Navy and gold are not categorical colours.** Navy is too dark and too grey, and gold is too light, to work as plain series colours in both themes. Navy and gold do their best work as highlight and context.
 - **Amber on a light background needs a direct label.** It is under 3:1.

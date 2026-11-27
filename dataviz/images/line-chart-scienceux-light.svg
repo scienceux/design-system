@@ -12,16 +12,16 @@
 <text x="497.5" y="420" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#515158">15:00</text>
 <text x="640.0" y="420" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#515158">17:00</text>
 <polyline points="70.0,351.7 141.2,315.4 212.5,285.2 283.8,267.1 355.0,291.2 426.2,255.0 497.5,242.9 568.8,279.2 640.0,327.5" fill="none" stroke="#9898cf" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-<polyline points="70.0,333.5 141.2,285.2 212.5,242.9 283.8,206.7 355.0,230.8 426.2,170.4 497.5,140.2 568.8,194.6 640.0,285.2" fill="none" stroke="#26263A" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
-<circle cx="70.0" cy="333.5" r="3.5" fill="#26263A" stroke="#fafafd" stroke-width="1.5"/>
-<circle cx="141.2" cy="285.2" r="3.5" fill="#26263A" stroke="#fafafd" stroke-width="1.5"/>
-<circle cx="212.5" cy="242.9" r="3.5" fill="#26263A" stroke="#fafafd" stroke-width="1.5"/>
-<circle cx="283.8" cy="206.7" r="3.5" fill="#26263A" stroke="#fafafd" stroke-width="1.5"/>
-<circle cx="355.0" cy="230.8" r="3.5" fill="#26263A" stroke="#fafafd" stroke-width="1.5"/>
-<circle cx="426.2" cy="170.4" r="3.5" fill="#26263A" stroke="#fafafd" stroke-width="1.5"/>
-<circle cx="497.5" cy="140.2" r="3.5" fill="#26263A" stroke="#fafafd" stroke-width="1.5"/>
-<circle cx="568.8" cy="194.6" r="3.5" fill="#26263A" stroke="#fafafd" stroke-width="1.5"/>
-<circle cx="640.0" cy="285.2" r="3.5" fill="#26263A" stroke="#fafafd" stroke-width="1.5"/>
+<polyline points="70.0,333.5 141.2,285.2 212.5,242.9 283.8,206.7 355.0,230.8 426.2,170.4 497.5,140.2 568.8,194.6 640.0,285.2" fill="none" stroke="#16171c" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="70.0" cy="333.5" r="4.5" fill="#FEB800" stroke="#16171c" stroke-width="1.5"/>
+<circle cx="141.2" cy="285.2" r="4.5" fill="#FEB800" stroke="#16171c" stroke-width="1.5"/>
+<circle cx="212.5" cy="242.9" r="4.5" fill="#FEB800" stroke="#16171c" stroke-width="1.5"/>
+<circle cx="283.8" cy="206.7" r="4.5" fill="#FEB800" stroke="#16171c" stroke-width="1.5"/>
+<circle cx="355.0" cy="230.8" r="4.5" fill="#FEB800" stroke="#16171c" stroke-width="1.5"/>
+<circle cx="426.2" cy="170.4" r="4.5" fill="#FEB800" stroke="#16171c" stroke-width="1.5"/>
+<circle cx="497.5" cy="140.2" r="4.5" fill="#FEB800" stroke="#16171c" stroke-width="1.5"/>
+<circle cx="568.8" cy="194.6" r="4.5" fill="#FEB800" stroke="#16171c" stroke-width="1.5"/>
+<circle cx="640.0" cy="285.2" r="4.5" fill="#FEB800" stroke="#16171c" stroke-width="1.5"/>
 <text x="648.0" y="289.20833333333337" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#16171c">2026</text>
 <text x="648.0" y="331.5" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="400" fill="#515158">2025</text>
 <text x="497.5" y="128.20833333333331" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#16171c">215 at 15:00</text>

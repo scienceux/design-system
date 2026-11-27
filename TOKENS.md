@@ -47,6 +47,7 @@ The class is the prefix plus the name, for example `bg-surface-page`, `text-text
 | `data-cat-2` |  | {color.chart.amber.light} #ce9200 | {color.chart.amber.dark} #cd9200 |
 | `data-cat-3` |  | {color.chart.teal.light} #009a9b | {color.chart.teal.dark} #21adad |
 | `data-cat-4` |  | {color.chart.rust.light} #c9593d | {color.chart.rust.dark} #da6f54 |
+| `data-accent` |  | {color.gold.DEFAULT} #FEB800 | {color.gold.DEFAULT} #FEB800 |
 
 ## Palette (only when no semantic colour fits, for example hover steps)
 
@@ -113,4 +114,4 @@ Families: `font-sans` Work Sans, `font-serif` Source Serif 4, `font-mono` JetBra
 
 `shadow-sm` see tokens.json, `shadow-md` see tokens.json, `shadow-lg` see tokens.json, `shadow-xl` see tokens.json, `shadow-2xl` see tokens.json, `shadow-inner` see tokens.json
 
-Token counts: 195 global, 39 light, 39 dark.
+Token counts: 195 global, 40 light, 40 dark.

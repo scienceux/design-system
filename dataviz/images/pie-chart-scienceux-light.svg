@@ -2,7 +2,7 @@
 <rect width="720" height="470" fill="#fafafd"/>
 <text x="16" y="34" font-family="'Source Serif 4',Georgia,serif" font-size="20" font-weight="500" fill="#16171c">Hepatology and surgery made up two thirds of sessions</text>
 <text font-family="'Work Sans',system-ui,sans-serif" font-size="13" fill="#515158"><tspan x="16" y="56">Share of sessions by specialty. Smaller groups combined as Other.</tspan></text>
-<path d="M190,290 L190.0,170.0 A120,120 0 0 1 272.1,377.5 Z" fill="#26263A" stroke="#fafafd" stroke-width="2"/>
+<path d="M190,290 L190.0,170.0 A120,120 0 0 1 272.1,377.5 Z" fill="#FEB800" stroke="#fafafd" stroke-width="2"/>
 <text x="322.0282609961317" y="241.72631351877573" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#16171c">38%</text>
 <path d="M190,290 L272.1,377.5 A120,120 0 0 1 92.9,360.5 Z" fill="#aaaad7" stroke="#fafafd" stroke-width="2"/>
 <text x="176.636619508771" y="435.36979897363733" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="400" fill="#16171c">27%</text>
@@ -12,7 +12,7 @@
 <text x="83.48422811247477" y="200.0937151240414" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="400" fill="#16171c">11%</text>
 <path d="M190,290 L132.2,184.8 A120,120 0 0 1 190.0,170.0 Z" fill="#d7d7ec" stroke="#fafafd" stroke-width="2"/>
 <text x="154.68603602259054" y="156.4611911197344" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="400" fill="#16171c">8%</text>
-<rect x="400" y="160" width="12" height="12" fill="#26263A"/><text x="422" y="170" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#16171c">General hepatology</text>
+<rect x="400" y="160" width="12" height="12" fill="#FEB800"/><text x="422" y="170" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#16171c">General hepatology</text>
 <text x="690" y="170" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#16171c">38%</text>
 <rect x="400" y="194" width="12" height="12" fill="#aaaad7"/><text x="422" y="204" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">Surgery</text>
 <text x="690" y="204" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">27%</text>
@@ -22,6 +22,6 @@
 <text x="690" y="272" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">11%</text>
 <rect x="400" y="296" width="12" height="12" fill="#d7d7ec"/><text x="422" y="306" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">Other</text>
 <text x="690" y="306" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="400" fill="#16171c">8%</text>
-<text x="400" y="360" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#26263A">General hepatology alone is more than a third.</text>
+<text x="400" y="360" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#16171c">General hepatology alone is more than a third.</text>
 <text x="16" y="458" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" fill="#515158">Illustrative data. Slices shaded in one hue; order is largest to smallest.</text>
 </svg>
