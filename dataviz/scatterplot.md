@@ -10,6 +10,14 @@ Use a scatterplot to show how two measures relate across many items (here: room 
 
 The before chart colours every band of the data. The after chart has a takeaway title, a short subtitle, grey points, and colour on only the few points that make the point.
 
+## In ScienceUX colours
+
+The same chart redrawn with the design system tokens (illustrative data, not the real figures). Navy on the light page, gold on the dark page.
+
+| Light | Dark |
+|---|---|
+| ![Scatterplot, light](images/scatterplot-scienceux-light.svg) | ![Scatterplot, dark](images/scatterplot-scienceux-dark.svg) |
+
 ## Principles
 
 1. **Title and notes state what you observe.** Describe the relationship in the data. Do not claim one variable causes another without other evidence.
