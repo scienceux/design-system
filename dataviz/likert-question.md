@@ -2,7 +2,7 @@
 
 Status: draft. For Linear SCI-220.
 
-Use to show a Likert item or block in a methods section or appendix: the exact item, drawn as a scale line, with clusters of dots at each score showing where participants answered. The average is marked. For a results section with percentages, see `likert-results.md`.
+Use to show a Likert item or block in a methods section or appendix: the exact item, drawn as a scale line, with a bar rising at each score showing how participants answered. The average is marked. For a results section with percentages, see `likert-results.md`.
 
 ## In ScienceUX colours
 
@@ -24,26 +24,26 @@ Illustrative wording and data. Replace with the exact items and real scores.
 
 1. **Show the item as participants saw it.** Exact wording, exact labels, same order and point count. Do not tidy the text. If the survey tool randomised item order, say so in the caption.
 2. **The scale is a line, not circles.** A horizontal line with a tick and a number at each point, labels under the ticks. Disagree on the left. Label every point the study labelled.
-3. **Show where people scored.** One dot per participant, or one dot per few participants when n is large (say which, in the subtitle). Dots stack straight up from their tick, in `data-context`. No jitter, no overlap.
+3. **Show how people scored.** A bar rises from each tick, height proportional to the number of participants, in `data-context`. Label the share (%) above the bars in a single item, and above the tallest bar only in a block. Same height scale across rows. State n in the subtitle.
 4. **Mark the average.** A diamond on the line at the mean, gold fill (`data-accent`) with a ring in the text colour. In a block, print the number at the row end under an "Average" header.
 5. **Same scale for every row.** A block shares one header of numbers and labels, and every row line has the same length and ticks.
 6. **Reverse-scored items stay as asked.** Note it in the caption.
-7. **Caption says what the figure is.** "Likert items as presented to participants, with scores (n = 60). Each dot is 3 participants. Diamonds mark the average. Items in presented order." Give number of items, points and who answered.
+7. **Caption says what the figure is.** "Likert items as presented to participants, with scores (n = 60). Bars show the share of participants at each score. Diamonds mark the average. Items in presented order." Give number of items, points and who answered.
 8. **Number items when there are several** ("Item 3 of 12") so the text and figure can point at each other.
 9. **One highlight only.** The diamond is the only gold. No colour per point.
 
 ## Anatomy
 
-- **Single item:** raised card, small mono item counter, the statement in serif, then the scale line with dot stacks above it and the average diamond on it. Number above the label under each tick.
-- **Block:** header row of numbers and labels, one row per statement. Statement text left, scale line right, dot stack above each tick, average at the row end. No boxes, no zebra stripes.
-- Keep the tallest stack inside the row. If a stack would overrun, make each dot stand for more people.
+- **Single item:** raised card, small mono item counter, the statement in serif, then the scale line with bars above it and the average diamond on it. Number above the label under each tick.
+- **Block:** header row of numbers and labels, one row per statement. Statement text left, scale line right, bar above each tick, average at the row end. No boxes, no zebra stripes.
+- Keep the tallest bar inside the row. Use the same height scale for every row so rows compare.
 
 ## Colour and type
 
 | Part | Token |
 |---|---|
 | Scale line and ticks | `text-secondary` |
-| Score dots | `data-context` |
+| Score bars | `data-context` |
 | Average diamond | `data-accent` with a `text-primary` ring |
 | Statement and numbers | `text-primary` |
 | Point labels and counter | `text-secondary` |

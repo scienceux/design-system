@@ -92,7 +92,7 @@ Design guidance for charts. Docs and images only, no code in `kit/` yet. The cha
 | `dataviz/bullet-chart.md` | Bullet chart. SCI-99. Principles, anatomy, example in ScienceUX colours. From Michael Lai. | draft |
 | `dataviz/data-table.md` | Data table. SCI-93. Principles, anatomy, example in ScienceUX colours. From Michael Lai. | draft |
 | `dataviz/key-metrics.md` | Key metric cards. SCI-94. Principles, anatomy, example in ScienceUX colours. From Michael Lai. | draft |
-| `dataviz/likert-question.md` | Likert item and block as a scale line with dot clusters of scores and the average marked, for methods sections. SCI-220. | draft |
+| `dataviz/likert-question.md` | Likert item and block as a scale line with score bars and the average marked, for methods sections. SCI-220. | draft |
 | `dataviz/likert-results.md` | Likert results: diverging bars, average and middle half marked, poll-style. SCI-220. | draft |
 | `dataviz/multiple-choice-results.md` | Multiple-choice results: sorted bars, winner highlighted, poll-style. SCI-220. | draft |
 
