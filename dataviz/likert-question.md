@@ -42,7 +42,7 @@ Illustrative wording and data. Replace with the exact items and real scores.
 
 | Part | Token |
 |---|---|
-| Scale line | `text-secondary` |
+| Scale line and ticks | neutral-400 (light), neutral-500 (dark), one grey for both |
 | Score bars | navy-300 (light), navy-700 (dark) |
 | Average diamond | `data-accent` with a `text-primary` ring |
 | Statement and numbers | `text-primary` |

@@ -15,7 +15,12 @@
 <text x="616" y="114" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#515158">Strongly</text>
 <text x="616" y="126" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#515158">agree</text>
 <text x="16" y="196" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#16171c">The slide design looked attractive.</text>
-<line x1="288" x2="640" y1="200" y2="200" stroke="#515158" stroke-width="1.5"/>
+<line x1="288" x2="640" y1="200" y2="200" stroke="#a2a2a9" stroke-width="1.5"/>
+<line x1="312" x2="312" y1="200" y2="205" stroke="#a2a2a9" stroke-width="1.5"/>
+<line x1="388" x2="388" y1="200" y2="205" stroke="#a2a2a9" stroke-width="1.5"/>
+<line x1="464" x2="464" y1="200" y2="205" stroke="#a2a2a9" stroke-width="1.5"/>
+<line x1="540" x2="540" y1="200" y2="205" stroke="#a2a2a9" stroke-width="1.5"/>
+<line x1="616" x2="616" y1="200" y2="205" stroke="#a2a2a9" stroke-width="1.5"/>
 <path d="M308.5,199 v-2.0 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v2.0 z" fill="#b8b9e3"/>
 <path d="M384.5,199 v-6.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v6.5 z" fill="#b8b9e3"/>
 <path d="M460.5,199 v-12.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v12.5 z" fill="#b8b9e3"/>
@@ -24,7 +29,12 @@
 <path d="M522.3,209 l-6,-8 l6,-8 l6,8 z" fill="#FEB800" stroke="#16171c" stroke-width="1.2" transform="translate(0,0)"/>
 <text x="704" y="204" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#16171c">3.8</text>
 <text x="16" y="264" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#16171c">The slide design was easy to follow.</text>
-<line x1="288" x2="640" y1="268" y2="268" stroke="#515158" stroke-width="1.5"/>
+<line x1="288" x2="640" y1="268" y2="268" stroke="#a2a2a9" stroke-width="1.5"/>
+<line x1="312" x2="312" y1="268" y2="273" stroke="#a2a2a9" stroke-width="1.5"/>
+<line x1="388" x2="388" y1="268" y2="273" stroke="#a2a2a9" stroke-width="1.5"/>
+<line x1="464" x2="464" y1="268" y2="273" stroke="#a2a2a9" stroke-width="1.5"/>
+<line x1="540" x2="540" y1="268" y2="273" stroke="#a2a2a9" stroke-width="1.5"/>
+<line x1="616" x2="616" y1="268" y2="273" stroke="#a2a2a9" stroke-width="1.5"/>
 <path d="M308.5,267 v-0.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v0.5 z" fill="#b8b9e3"/>
 <path d="M384.5,267 v-5.0 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v5.0 z" fill="#b8b9e3"/>
 <path d="M460.5,267 v-17.0 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v17.0 z" fill="#b8b9e3"/>
@@ -33,7 +43,12 @@
 <path d="M526.1,277 l-6,-8 l6,-8 l6,8 z" fill="#FEB800" stroke="#16171c" stroke-width="1.2" transform="translate(0,0)"/>
 <text x="704" y="272" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#16171c">3.8</text>
 <text x="16" y="332" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#16171c">I would use this style in my own talks.</text>
-<line x1="288" x2="640" y1="336" y2="336" stroke="#515158" stroke-width="1.5"/>
+<line x1="288" x2="640" y1="336" y2="336" stroke="#a2a2a9" stroke-width="1.5"/>
+<line x1="312" x2="312" y1="336" y2="341" stroke="#a2a2a9" stroke-width="1.5"/>
+<line x1="388" x2="388" y1="336" y2="341" stroke="#a2a2a9" stroke-width="1.5"/>
+<line x1="464" x2="464" y1="336" y2="341" stroke="#a2a2a9" stroke-width="1.5"/>
+<line x1="540" x2="540" y1="336" y2="341" stroke="#a2a2a9" stroke-width="1.5"/>
+<line x1="616" x2="616" y1="336" y2="341" stroke="#a2a2a9" stroke-width="1.5"/>
 <path d="M308.5,335 v-6.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v6.5 z" fill="#b8b9e3"/>
 <path d="M384.5,335 v-12.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v12.5 z" fill="#b8b9e3"/>
 <path d="M460.5,335 v-21.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v21.5 z" fill="#b8b9e3"/>
@@ -42,7 +57,12 @@
 <path d="M484.3,345 l-6,-8 l6,-8 l6,8 z" fill="#FEB800" stroke="#16171c" stroke-width="1.2" transform="translate(0,0)"/>
 <text x="704" y="340" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#16171c">3.3</text>
 <text x="16" y="400" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#16171c">The slide design felt cluttered.</text>
-<line x1="288" x2="640" y1="404" y2="404" stroke="#515158" stroke-width="1.5"/>
+<line x1="288" x2="640" y1="404" y2="404" stroke="#a2a2a9" stroke-width="1.5"/>
+<line x1="312" x2="312" y1="404" y2="409" stroke="#a2a2a9" stroke-width="1.5"/>
+<line x1="388" x2="388" y1="404" y2="409" stroke="#a2a2a9" stroke-width="1.5"/>
+<line x1="464" x2="464" y1="404" y2="409" stroke="#a2a2a9" stroke-width="1.5"/>
+<line x1="540" x2="540" y1="404" y2="409" stroke="#a2a2a9" stroke-width="1.5"/>
+<line x1="616" x2="616" y1="404" y2="409" stroke="#a2a2a9" stroke-width="1.5"/>
 <path d="M308.5,403 v-24.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v24.5 z" fill="#b8b9e3"/>
 <path d="M384.5,403 v-27.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v27.5 z" fill="#b8b9e3"/>
 <path d="M460.5,403 v-12.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v12.5 z" fill="#b8b9e3"/>
