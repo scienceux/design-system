@@ -62,4 +62,4 @@ Statement in a single item: `font-serif text-h5`. Block statements: `font-sans t
 
 ## Minimal list version
 
-For methods text where scores are reported elsewhere: the statements (unnumbered) under one horizontal scale, strongly disagree at left. No scores. Use the exact item wording and scale labels.
+For methods text where scores are reported elsewhere: the statements (unnumbered) in a panel under one horizontal scale with arrows at both ends, strongly disagree at left. The scale spans the panel width. No scores. Use the exact item wording and scale labels.

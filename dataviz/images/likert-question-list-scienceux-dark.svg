@@ -1,28 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" role="img" aria-label="Four numbered statements below a horizontal five-point scale from strongly disagree at left to strongly agree at right.">
-<rect width="720" height="330" fill="#0a0a0c"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 346" width="720" height="346" role="img" aria-label="Four statements in a panel below a horizontal five-point scale with arrows at both ends, from strongly disagree at left to strongly agree at right.">
+<rect width="720" height="346" fill="#0a0a0c"/>
 <text x="16" y="34" font-family="'Source Serif 4',Georgia,serif" font-size="20" font-weight="500" fill="#fafafd">Likert items, as participants saw them</text>
 <text font-family="'Work Sans',system-ui,sans-serif" font-size="13" fill="#d3d3db"><tspan x="16" y="56">Rate each statement on the scale above.</tspan></text>
-<text x="70" y="100" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#fafafd">1</text>
-<text x="70" y="114" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">Strongly</text>
-<text x="70" y="126" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">disagree</text>
-<line x1="70" x2="70" y1="140" y2="147" stroke="#d3d3db" stroke-width="1.5"/>
-<text x="170" y="100" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#fafafd">2</text>
-<text x="170" y="114" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">Disagree</text>
-<line x1="170" x2="170" y1="140" y2="147" stroke="#d3d3db" stroke-width="1.5"/>
-<text x="270" y="100" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#fafafd">3</text>
-<text x="270" y="114" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">Neutral</text>
-<line x1="270" x2="270" y1="140" y2="147" stroke="#d3d3db" stroke-width="1.5"/>
-<text x="370" y="100" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#fafafd">4</text>
-<text x="370" y="114" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">Agree</text>
-<line x1="370" x2="370" y1="140" y2="147" stroke="#d3d3db" stroke-width="1.5"/>
-<text x="470" y="100" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#fafafd">5</text>
-<text x="470" y="114" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">Strongly</text>
-<text x="470" y="126" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">agree</text>
-<line x1="470" x2="470" y1="140" y2="147" stroke="#d3d3db" stroke-width="1.5"/>
-<line x1="70" x2="470" y1="140" y2="140" stroke="#d3d3db" stroke-width="1.5"/>
-<text x="16" y="186" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="15" font-weight="400" fill="#fafafd">The slide design looked attractive.</text>
-<text x="16" y="220" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="15" font-weight="400" fill="#fafafd">The slide design was easy to follow.</text>
-<text x="16" y="254" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="15" font-weight="400" fill="#fafafd">I would use this style in my own talks.</text>
-<text x="16" y="288" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="15" font-weight="400" fill="#fafafd">The slide design felt cluttered.</text>
-<text x="16" y="318" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" fill="#d3d3db">Illustrative wording. Replace with the exact items and scale labels.</text>
+<text x="76.0" y="100" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#fafafd">1</text>
+<text x="76.0" y="114" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">Strongly</text>
+<text x="76.0" y="126" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">disagree</text>
+<line x1="76.0" x2="76.0" y1="136" y2="144" stroke="#d3d3db" stroke-width="1.5"/>
+<text x="218.0" y="100" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#fafafd">2</text>
+<text x="218.0" y="114" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">Disagree</text>
+<line x1="218.0" x2="218.0" y1="136" y2="144" stroke="#d3d3db" stroke-width="1.5"/>
+<text x="360.0" y="100" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#fafafd">3</text>
+<text x="360.0" y="114" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">Neutral</text>
+<line x1="360.0" x2="360.0" y1="136" y2="144" stroke="#d3d3db" stroke-width="1.5"/>
+<text x="502.0" y="100" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#fafafd">4</text>
+<text x="502.0" y="114" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">Agree</text>
+<line x1="502.0" x2="502.0" y1="136" y2="144" stroke="#d3d3db" stroke-width="1.5"/>
+<text x="644.0" y="100" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#fafafd">5</text>
+<text x="644.0" y="114" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">Strongly</text>
+<text x="644.0" y="126" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">agree</text>
+<line x1="644.0" x2="644.0" y1="136" y2="144" stroke="#d3d3db" stroke-width="1.5"/>
+<path d="M24,140 H696 M31,134 L24,140 L31,146 M689,134 L696,140 L689,146" fill="none" stroke="#d3d3db" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="16" y="162" width="688" height="148" rx="8" fill="#16171c"/>
+<text x="36" y="192" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="15" font-weight="400" fill="#fafafd">The slide design looked attractive.</text>
+<text x="36" y="224" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="15" font-weight="400" fill="#fafafd">The slide design was easy to follow.</text>
+<text x="36" y="256" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="15" font-weight="400" fill="#fafafd">I would use this style in my own talks.</text>
+<text x="36" y="288" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="15" font-weight="400" fill="#fafafd">The slide design felt cluttered.</text>
+<text x="16" y="334" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" fill="#d3d3db">Illustrative wording. Replace with the exact items and scale labels.</text>
 </svg>
