@@ -59,3 +59,7 @@ Statement in a single item: `font-serif text-h5`. Block statements: `font-sans t
 - Need to confirm the study's exact scale labels and item wording before the protocols paper uses these.
 - Multiple-choice question (methods version) not drawn yet.
 - No code component yet.
+
+## Minimal list version
+
+For methods text where scores are reported elsewhere: numbered statements plus one shared scale, no scores. Two layouts: `likert-question-list` (vertical scale beside the items, strongly agree at top) and `likert-question-list-horizontal` (scale above the items, strongly disagree at left). Use the exact item wording and scale labels.
