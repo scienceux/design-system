@@ -31,6 +31,7 @@ Illustrative wording and data. Replace with the exact items and real scores.
 7. **Caption says what the figure is.** "Likert items as presented to participants, with scores (n = 60). Bar height is the number of participants at each score. Diamonds mark the average. Items in presented order." Give number of items, points and who answered.
 8. **Number items when there are several** ("Item 3 of 12") so the text and figure can point at each other.
 9. **One highlight only.** The diamond is the only gold. No colour per point.
+10. **Wrap long statements, don't let them run into the scale.** In a block, the statement has a fixed-width box (statement start to just before the scale line, minus a margin of about 10px). Measure it: if a statement is wider than the box, break it at a word boundary onto a second line, and push that row's own line, bars, diamond and average down by one line's height — other rows are unaffected. Never let statement text and the scale line (or its bars) overlap.
 
 ## Anatomy
 
