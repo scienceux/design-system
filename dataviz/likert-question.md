@@ -2,7 +2,7 @@
 
 Status: draft. For Linear SCI-220.
 
-Use to show a Likert item or block in a methods section or appendix: the exact item, drawn over a numbered scale, with a circle at each score sized by how many participants chose it. The average is marked. For a results section with percentages, see `likert-results.md`.
+Use to show a Likert item or block in a methods section or appendix: the exact item, drawn as a scale line, with a bar rising at each score showing how participants answered. The average is marked. For a results section with percentages, see `likert-results.md`.
 
 ## In ScienceUX colours
 
@@ -24,25 +24,26 @@ Illustrative wording and data. Replace with the exact items and real scores.
 
 1. **Show the item as participants saw it.** Exact wording, exact labels, same order and point count. Do not tidy the text. If the survey tool randomised item order, say so in the caption.
 2. **The scale is a line, not circles.** A horizontal line with a number at each point and the label under it. Disagree on the left. Label every point the study labelled.
-3. **Show how people scored.** A circle sits above each number, area proportional to the number of participants (small for few, large for many). No percentages or counts on the circles. Circles sit close to the background: navy-300 on light, navy-700 on dark (below `data-context`, so a one-off step, not yet a token). The numbers and average diamond carry the information, so the circles can stay quiet. Same area scale across rows. State n in the subtitle.
+3. **Show how people scored.** A thin bar rises from each tick, height proportional to the number of participants. No percentages or counts on the bars. Bars sit close to the background: navy-300 on light, navy-700 on dark (below `data-context`, so a one-off step, not yet a token). The axis, numbers and average diamond carry the information, so the bars can stay quiet. Same height scale across rows. State n in the subtitle.
 4. **Mark the average.** A diamond on the line at the mean, gold fill (`data-accent`) with a ring in the text colour. In a block, print the number at the row end under an "Average" header.
-5. **Same scale for every row.** A block shares one header of numbers and labels, and every row uses the same columns and height scale.
+5. **Same scale for every row.** A block shares one header of numbers and labels, and every row line has the same length and ticks.
 6. **Reverse-scored items stay as asked.** Note it in the caption.
-7. **Caption says what the figure is.** "Likert items as presented to participants, with scores (n = 60). Circle area is the number of participants at each score. Diamonds mark the average. Items in presented order." Give number of items, points and who answered.
+7. **Caption says what the figure is.** "Likert items as presented to participants, with scores (n = 60). Bar height is the number of participants at each score. Diamonds mark the average. Items in presented order." Give number of items, points and who answered.
 8. **Number items when there are several** ("Item 3 of 12") so the text and figure can point at each other.
 9. **One highlight only.** The diamond is the only gold. No colour per point.
 
 ## Anatomy
 
-- **Single item:** raised card, small mono item counter, the statement in serif, then the circles, a number under each with its label below, and the average diamond just under the circles at its position. No scale line or ticks.
-- **Block:** header row of numbers and labels, one row per statement. Statement text left, circles right, in columns under the header numbers, average at the row end. No boxes, no zebra stripes.
-- Keep the largest circle inside the row. Use the same area scale for every row so rows compare.
+- **Single item:** raised card, small mono item counter, the statement in serif, then the scale line with bars above it and the average diamond on it. Number above the label under each tick.
+- **Block:** header row of numbers and labels, one row per statement. Statement text left, scale line right, bar above each tick, average at the row end. No boxes, no zebra stripes.
+- Keep the tallest bar inside the row. Use the same height scale for every row so rows compare.
 
 ## Colour and type
 
 | Part | Token |
 |---|---|
-| Score circles | navy-300 (light), navy-700 (dark) |
+| Scale line and ticks | neutral-400 (light), neutral-500 (dark), one grey for both |
+| Score bars | navy-300 (light), navy-700 (dark) |
 | Average diamond | `data-accent` with a `text-primary` ring |
 | Statement and numbers | `text-primary` |
 | Point labels and counter | `text-secondary` |
