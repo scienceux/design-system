@@ -36,10 +36,10 @@ Illustrative wording and data. Replace with the exact items and real scores.
 
 ## Anatomy
 
-- **Single item:** raised card, small mono item counter (only when the item is one of several being referenced, e.g. "Item 3 of 12"), the statement in serif, then the scale line with bars above it and the average diamond on it. Number above the label under each tick.
+- **Single item:** small mono item counter (only when the item is one of several being referenced, e.g. "Item 3 of 12"), the statement in serif, then the scale line with bars above it and the average diamond on it. Number above the label under each tick.
 - **Block:** header row of numbers and labels, one row per statement. Statement text left, scale line right, bar above each tick, average at the row end. No boxes, no zebra stripes.
 - Keep the tallest bar inside the row, with clear space above it (see the cap in principle 3). Use the same height scale for every row so rows compare.
-- Embedded in a captioned figure (principle 11): just the card and its contents — no title, subtitle or footer text in the image itself.
+- Embedded in a captioned figure (principle 11): just the statement and scale on the plain page background — no title, subtitle or footer text in the image itself, and no raised card either. A card only earns its place when the item needs visually separating from other content sharing the same page background (e.g. a standalone image, or a single item sitting among other unrelated elements) — stacking a near-white card on the near-white page for no reason just reads as a second, pointless background colour.
 
 ## Colour and type
 
@@ -50,7 +50,7 @@ Illustrative wording and data. Replace with the exact items and real scores.
 | Average diamond | `data-accent` with a `text-primary` ring |
 | Statement and numbers | `text-primary` |
 | Point labels and counter | `text-secondary` |
-| Card | `surface-raised` tone |
+| Card (only when used — see anatomy) | `surface-raised` tone |
 | Connector line and row rules | `border-subtle` |
 
 Statement in a single item: `font-serif text-h5`. Block statements: `font-sans text-body`. Labels `font-sans text-body-xs`. Counter `font-mono` caption.
