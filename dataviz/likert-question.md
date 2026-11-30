@@ -2,11 +2,11 @@
 
 Status: draft. For Linear SCI-220.
 
-Use to show a Likert item or block exactly as participants saw it, in a methods section or appendix. It documents the instrument. For the answers, see `likert-results.md`.
+Use to show a Likert item or block in a methods section or appendix: the exact item, drawn as a scale line, with clusters of dots at each score showing where participants answered. The average is marked. For a results section with percentages, see `likert-results.md`.
 
 ## In ScienceUX colours
 
-Illustrative wording. Replace with the exact items used in the study.
+Illustrative wording and data. Replace with the exact items and real scores.
 
 **One item**
 
@@ -22,27 +22,29 @@ Illustrative wording. Replace with the exact items used in the study.
 
 ## Principles
 
-1. **Show it as participants saw it.** Exact wording, exact labels, same order and point count. Do not tidy the text. If the survey tool randomised item order, say so in the caption.
-2. **Nothing pre-selected.** The methods figure shows an unanswered item. The selected state is for reference only (see below).
-3. **Label the points.** Number every point and put the label under it. End points always labelled. Label the middle too if participants saw it labelled. Do not label only the ends if the study labelled all five.
-4. **One scale, one set of labels.** A block repeats the same labelled points for every statement, with the labels once in the header.
-5. **Use the same direction as the survey.** Disagree on the left. If reverse-scored items were used, keep them as shown and note it in the caption.
-6. **Caption says what the figure is.** "Likert items as presented to participants (Qualtrics, desktop). Items shown in presented order." Give the number of items, the scale and who saw it.
-7. **Number items when there are several** ("Item 3 of 12") so the text and the figure can point at each other.
-8. **Do not decorate.** No emoji, stars or colour per point. The answer scale is not a chart; colour is reserved for results.
+1. **Show the item as participants saw it.** Exact wording, exact labels, same order and point count. Do not tidy the text. If the survey tool randomised item order, say so in the caption.
+2. **The scale is a line, not circles.** A horizontal line with a tick and a number at each point, labels under the ticks. Disagree on the left. Label every point the study labelled.
+3. **Show where people scored.** One dot per participant, or one dot per few participants when n is large (say which, in the subtitle). Dots stack straight up from their tick, in `data-context`. No jitter, no overlap.
+4. **Mark the average.** A diamond on the line at the mean, gold fill (`data-accent`) with a ring in the text colour. In a block, print the number at the row end under an "Average" header.
+5. **Same scale for every row.** A block shares one header of numbers and labels, and every row line has the same length and ticks.
+6. **Reverse-scored items stay as asked.** Note it in the caption.
+7. **Caption says what the figure is.** "Likert items as presented to participants, with scores (n = 60). Each dot is 3 participants. Diamonds mark the average. Items in presented order." Give number of items, points and who answered.
+8. **Number items when there are several** ("Item 3 of 12") so the text and figure can point at each other.
+9. **One highlight only.** The diamond is the only gold. No colour per point.
 
 ## Anatomy
 
-- **Single item:** raised card, small mono item counter, the statement in serif, then a row of five radio points joined by a faint line. Number above the label under each point.
-- **Block:** header row with the point numbers and labels, a rule, then one row per statement with radio points in aligned columns. Hairline between rows, no zebra stripes and no boxes. Statement text left, points right.
-- **Selected state:** a gold fill (`data-accent`) inside a ring in the text colour. The only use of colour in the question.
+- **Single item:** raised card, small mono item counter, the statement in serif, then the scale line with dot stacks above it and the average diamond on it. Number above the label under each tick.
+- **Block:** header row of numbers and labels, one row per statement. Statement text left, scale line right, dot stack above each tick, average at the row end. No boxes, no zebra stripes.
+- Keep the tallest stack inside the row. If a stack would overrun, make each dot stand for more people.
 
 ## Colour and type
 
 | Part | Token |
 |---|---|
-| Empty radio outline | `data-reference` |
-| Selected radio fill | `data-accent` with a `text-primary` ring |
+| Scale line and ticks | `text-secondary` |
+| Score dots | `data-context` |
+| Average diamond | `data-accent` with a `text-primary` ring |
 | Statement and numbers | `text-primary` |
 | Point labels and counter | `text-secondary` |
 | Card | `surface-raised` tone |
@@ -52,7 +54,8 @@ Statement in a single item: `font-serif text-h5`. Block statements: `font-sans t
 
 ## Open questions
 
-- Does the methods figure need the 7-point version? The layout holds seven points in the single item; the block needs narrower columns.
+- A 7-point version needs narrower columns in the block.
+- Alternative: show the question alone with radio points (the pre-answer view) if a journal wants it. Not drawn.
 - Need to confirm the study's exact scale labels and item wording before the protocols paper uses these.
 - Multiple-choice question (methods version) not drawn yet.
 - No code component yet.
