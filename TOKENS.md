@@ -48,6 +48,11 @@ The class is the prefix plus the name, for example `bg-surface-page`, `text-text
 | `data-cat-3` |  | {color.chart.teal.light} #009a9b | {color.chart.teal.dark} #21adad |
 | `data-cat-4` |  | {color.chart.rust.light} #c9593d | {color.chart.rust.dark} #da6f54 |
 | `data-accent` |  | {color.gold.DEFAULT} #FEB800 | {color.gold.DEFAULT} #FEB800 |
+| `data-div-1` |  | {color.gold.700} #af7100 | {color.gold.500} #FEB800 |
+| `data-div-2` |  | {color.gold.300} #ffcf60 | {color.gold.700} #af7100 |
+| `data-div-3` |  | {color.neutral.300} #d3d3db | {color.neutral.700} #3f3f45 |
+| `data-div-4` |  | {color.navy.400} #9898cf | {color.navy.500} #7978b7 |
+| `data-div-5` |  | {color.navy.900} #26263A | {color.navy.300} #b8b9e3 |
 
 ## Palette (only when no semantic colour fits, for example hover steps)
 
@@ -114,4 +119,4 @@ Families: `font-sans` Work Sans, `font-serif` Source Serif 4, `font-mono` JetBra
 
 `shadow-sm` see tokens.json, `shadow-md` see tokens.json, `shadow-lg` see tokens.json, `shadow-xl` see tokens.json, `shadow-2xl` see tokens.json, `shadow-inner` see tokens.json
 
-Token counts: 195 global, 40 light, 40 dark.
+Token counts: 195 global, 45 light, 45 dark.

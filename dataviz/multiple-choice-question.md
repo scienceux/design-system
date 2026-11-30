@@ -1,0 +1,16 @@
+# Multiple-choice question
+
+Use to show multiple-choice items in a methods section or appendix, as participants saw them. For a results poll, see `multiple-choice-results.md`.
+
+## Versions
+
+- **Minimal** (`multiple-choice-question-minimal`): bold question stem, then the options in order under it, each with an empty circle (one answer allowed). The correct answer gets a gold filled circle with a navy check and semibold text. No scores.
+- **Full** (`multiple-choice-question-full`): the same, plus a thin bar beside each option for how many participants chose it. The correct answer keeps the gold check and also gets a gold bar (`data-accent`); all others are quiet navy-300 (light) / navy-700 (dark), as in the Likert figure. Omit gold if the item has no correct answer.
+
+## Principles
+
+1. **Exact wording and order.** Stems and options as participants saw them, in presented order (note if randomised).
+2. **Hollow circles, not heavy black dots.** One-answer questions use empty circles in the secondary text colour. Use squares if several answers are allowed.
+3. **Space groups clearly.** More space between questions than between options.
+4. **No percentages or counts on bars.** Same length scale across all questions. State n in the subtitle.
+5. **Caption says what it is.** Number of items, answer format, who answered.
