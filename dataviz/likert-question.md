@@ -23,7 +23,7 @@ Illustrative wording and data. Replace with the exact items and real scores.
 ## Principles
 
 1. **Show the item as participants saw it.** Exact wording, exact labels, same order and point count. Do not tidy the text. If the survey tool randomised item order, say so in the caption.
-2. **The scale is a line, not circles.** A horizontal line with a tick and a number at each point, labels under the ticks. Disagree on the left. Label every point the study labelled.
+2. **The scale is a line, not circles.** A horizontal line with a number at each point and the label under it. Disagree on the left. Label every point the study labelled.
 3. **Show how people scored.** A thin bar rises from each tick, height proportional to the number of participants. No percentages or counts on the bars. Bars sit close to the background: navy-300 on light, navy-700 on dark (below `data-context`, so a one-off step, not yet a token). The axis, numbers and average diamond carry the information, so the bars can stay quiet. Same height scale across rows. State n in the subtitle.
 4. **Mark the average.** A diamond on the line at the mean, gold fill (`data-accent`) with a ring in the text colour. In a block, print the number at the row end under an "Average" header.
 5. **Same scale for every row.** A block shares one header of numbers and labels, and every row line has the same length and ticks.
@@ -42,7 +42,7 @@ Illustrative wording and data. Replace with the exact items and real scores.
 
 | Part | Token |
 |---|---|
-| Scale line and ticks | `text-secondary` |
+| Scale line | `text-secondary` |
 | Score bars | navy-300 (light), navy-700 (dark) |
 | Average diamond | `data-accent` with a `text-primary` ring |
 | Statement and numbers | `text-primary` |
