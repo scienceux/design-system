@@ -24,7 +24,7 @@ Illustrative wording and data. Replace with the exact items and real scores.
 
 1. **Show the item as participants saw it.** Exact wording, exact labels, same order and point count. Do not tidy the text. If the survey tool randomised item order, say so in the caption.
 2. **The scale is a line, not circles.** A horizontal line with a number at each point and the label under it. Disagree on the left. Label every point the study labelled.
-3. **Show how people scored.** A thin bar rises from each tick, height proportional to the number of participants. No percentages or counts on the bars. Bars sit close to the background: navy-300 on light, navy-700 on dark (below `data-context`, so a one-off step, not yet a token). The axis, numbers and average diamond carry the information, so the bars can stay quiet. Same height scale across rows. State n in the subtitle.
+3. **Show how people scored.** A thin bar rises from each tick, height proportional to the number of participants. No percentages or counts on the bars. Bars sit close to the background: navy-300 on light, navy-700 on dark (below `data-context`, so a one-off step, not yet a token). The axis, numbers and average diamond carry the information, so the bars can stay quiet. Same height scale across rows. State n in the subtitle. **Cap the tallest bar well below the row above it:** in a block, the tallest bar's height must leave at least 25px of clear space under the line above (for the common 68px row spacing, that means a max bar height of about 35–40px, never close to 68px); in a single item, leave at least 40px of clear space between the tallest bar's top and the statement text above the scale. Pick the height scale from the tallest bar you actually have to draw, not a round number — a bar that touches or crosses the line or text above it is a bug, not a style choice.
 4. **Mark the average.** A diamond on the line at the mean, gold fill (`data-accent`) with a ring in the text colour. In a block, print the number at the row end under an "Average" header.
 5. **Same scale for every row.** A block shares one header of numbers and labels, and every row line has the same length and ticks.
 6. **Reverse-scored items stay as asked.** Note it in the caption.
@@ -36,7 +36,7 @@ Illustrative wording and data. Replace with the exact items and real scores.
 
 - **Single item:** raised card, small mono item counter, the statement in serif, then the scale line with bars above it and the average diamond on it. Number above the label under each tick.
 - **Block:** header row of numbers and labels, one row per statement. Statement text left, scale line right, bar above each tick, average at the row end. No boxes, no zebra stripes.
-- Keep the tallest bar inside the row. Use the same height scale for every row so rows compare.
+- Keep the tallest bar inside the row, with clear space above it (see the cap in principle 3). Use the same height scale for every row so rows compare.
 
 ## Colour and type
 
