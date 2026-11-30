@@ -60,6 +60,7 @@ Statement in a single item: `font-serif text-h5`. Block statements: `font-sans t
 - Multiple-choice question (methods version) not drawn yet.
 - No code component yet.
 
-## Minimal list version
+## Two versions
 
-For methods text where scores are reported elsewhere: the statements (unnumbered) in a panel under one horizontal scale with arrows at both ends, strongly disagree at left. The scale spans the panel width. No scores. Use the exact item wording and scale labels.
+- **Full** (`likert-question-single`, `likert-question-matrix`): the item as participants saw it, with how they scored (bars, ruler, average diamond). Use when scores belong in the methods figure.
+- **Minimal** (`likert-question-minimal`): the statements, unnumbered, with one vertical scale beside them (strongly agree at top, strongly disagree at bottom). No scores. Use when scores are reported elsewhere. Exact item wording and scale labels.
