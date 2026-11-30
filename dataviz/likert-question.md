@@ -31,13 +31,15 @@ Illustrative wording and data. Replace with the exact items and real scores.
 7. **Caption says what the figure is.** "Likert items as presented to participants, with scores (n = 60). Bar height is the number of participants at each score. Diamonds mark the average. Items in presented order." Give number of items, points and who answered.
 8. **Number items when there are several** ("Item 3 of 12") so the text and figure can point at each other.
 9. **One highlight only.** The diamond is the only gold. No colour per point.
-10. **Wrap long statements, don't let them run into the scale.** In a block, the statement has a fixed-width box (statement start to just before the scale line, minus a margin of about 10px). Measure it: if a statement is wider than the box, break it at a word boundary onto a second line, and push that row's own line, bars, diamond and average down by one line's height — other rows are unaffected. Never let statement text and the scale line (or its bars) overlap.
+10. **Wrap long statements, don't let them run into the scale.** In a block, the statement has a fixed-width box (statement start to just before the scale line, minus a margin of about 10px). Measure it: if a statement is wider than the box, break it at a word boundary onto a second line, and push that row's own line, bars, diamond and average down by one line's height — other rows are unaffected. Never let statement text and the scale line (or its bars) overlap. The same applies to the point labels under each tick: give each one a fixed-width box (roughly the tick spacing, minus a margin) and wrap it onto a second line rather than abbreviating the label or letting neighbouring labels collide — exact wording (principle 1) still applies, so shortening a label to make it fit is not an option. An end label (the first or last point) has no neighbour on its outward side and so needs its box constrained only on the inward side.
+11. **Don't duplicate the figure's own caption inside the image.** When the figure sits in a document that already numbers and captions it (a paper, slide, or report), the in-image title, subtitle and source/footer line are redundant — drop them and draw only the card/statement/scale. Keep them only when the image will be shared on its own with no surrounding caption (e.g. a social post).
 
 ## Anatomy
 
-- **Single item:** raised card, small mono item counter, the statement in serif, then the scale line with bars above it and the average diamond on it. Number above the label under each tick.
+- **Single item:** raised card, small mono item counter (only when the item is one of several being referenced, e.g. "Item 3 of 12"), the statement in serif, then the scale line with bars above it and the average diamond on it. Number above the label under each tick.
 - **Block:** header row of numbers and labels, one row per statement. Statement text left, scale line right, bar above each tick, average at the row end. No boxes, no zebra stripes.
 - Keep the tallest bar inside the row, with clear space above it (see the cap in principle 3). Use the same height scale for every row so rows compare.
+- Embedded in a captioned figure (principle 11): just the card and its contents — no title, subtitle or footer text in the image itself.
 
 ## Colour and type
 
