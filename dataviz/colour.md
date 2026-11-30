@@ -10,6 +10,7 @@ Status: draft. Every colour here comes from the brand navy (#26263A) and gold (#
 | Context | Everything else | `data-context`, `data-reference` for benchmark lines |
 | Identity (categorical) | Which group, when groups really must be told apart | `data-cat-1` to `data-cat-4`, used in order, never skipped |
 | Magnitude (sequential) | How much | The `navy` ramp, 100 (low) to 700 (high), one hue only |
+| Polarity (diverging) | Above or below a midpoint, such as agree and disagree | `data-div-1` to `data-div-5`: gold arm, grey middle, navy arm |
 
 Start with emphasis and context. Reach for categorical only when two or more groups truly need separate colours.
 
@@ -41,7 +42,7 @@ Run with the dataviz validator (OKLab colour difference, colour-blind simulation
 
 ## Not done yet
 
-- **Diverging scale** (above and below a benchmark). Likely gold on one arm, navy on the other, with a grey middle. Needs checking before it goes in.
+- **Diverging scale** is in as `data-div-1` to `data-div-5` (gold arm, grey middle, navy arm). Used by `likert-scale.md`. Not yet run through the colour-blind validator.
 - **Status colours** (good, warning, error) already exist as `feedback-*`. Chart states should reuse them with an icon and label, not new colours.
 - **Neutrals** are now tinted toward the brand navy (same lightness as before, so contrast is unchanged). Sites pick this up when they next take the design system.
 - **Feedback colours and lime** are unchanged.
