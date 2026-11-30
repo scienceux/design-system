@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 508" width="720" height="508" role="img" aria-label="Three multiple-choice questions, each with its answer options listed below the question. Bars show how many participants chose each option.">
+<rect width="720" height="508" fill="#fafafd"/>
+<text x="16" y="34" font-family="'Source Serif 4',Georgia,serif" font-size="20" font-weight="500" fill="#16171c">Multiple-choice items, with how participants answered</text>
+<text font-family="'Work Sans',system-ui,sans-serif" font-size="13" fill="#515158"><tspan x="16" y="56">Bar length is the number of participants (n = 60) choosing each option. Gold marks the correct answer.</tspan></text>
+<text x="16" y="100" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="15" font-weight="600" fill="#16171c">In what year did the Tasmanian Tiger go extinct?</text>
+<circle cx="24" cy="128" r="6" fill="none" stroke="#515158" stroke-width="1.5"/>
+<text x="44" y="132" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#16171c">1926</text>
+<path d="M420,120 h27.599999999999998 a3,3 0 0 1 3,3 v6 a3,3 0 0 1 -3,3 h-27.599999999999998 z" fill="#b8b9e3"/>
+<circle cx="24" cy="152" r="6" fill="none" stroke="#515158" stroke-width="1.5"/>
+<text x="44" y="156" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#16171c">1936</text>
+<path d="M420,144 h126.19999999999999 a3,3 0 0 1 3,3 v6 a3,3 0 0 1 -3,3 h-126.19999999999999 z" fill="#FEB800"/>
+<circle cx="24" cy="176" r="6" fill="none" stroke="#515158" stroke-width="1.5"/>
+<text x="44" y="180" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#16171c">1946</text>
+<path d="M420,168 h24.2 a3,3 0 0 1 3,3 v6 a3,3 0 0 1 -3,3 h-24.2 z" fill="#b8b9e3"/>
+<circle cx="24" cy="200" r="6" fill="none" stroke="#515158" stroke-width="1.5"/>
+<text x="44" y="204" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#16171c">1956</text>
+<path d="M420,192 h14.0 a3,3 0 0 1 3,3 v6 a3,3 0 0 1 -3,3 h-14.0 z" fill="#b8b9e3"/>
+<text x="16" y="242" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="15" font-weight="600" fill="#16171c">What were the primary causes of the Tasmanian Tiger's extinction?</text>
+<circle cx="24" cy="270" r="6" fill="none" stroke="#515158" stroke-width="1.5"/>
+<text x="44" y="274" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#16171c">Climate change and disease</text>
+<path d="M420,262 h20.8 a3,3 0 0 1 3,3 v6 a3,3 0 0 1 -3,3 h-20.8 z" fill="#b8b9e3"/>
+<circle cx="24" cy="294" r="6" fill="none" stroke="#515158" stroke-width="1.5"/>
+<text x="44" y="298" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#16171c">Food shortages and drought</text>
+<path d="M420,286 h14.0 a3,3 0 0 1 3,3 v6 a3,3 0 0 1 -3,3 h-14.0 z" fill="#b8b9e3"/>
+<circle cx="24" cy="318" r="6" fill="none" stroke="#515158" stroke-width="1.5"/>
+<text x="44" y="322" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#16171c">Invasive species and competition</text>
+<path d="M420,310 h37.8 a3,3 0 0 1 3,3 v6 a3,3 0 0 1 -3,3 h-37.8 z" fill="#b8b9e3"/>
+<circle cx="24" cy="342" r="6" fill="none" stroke="#515158" stroke-width="1.5"/>
+<text x="44" y="346" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#16171c">Hunting and habitat loss</text>
+<path d="M420,334 h119.39999999999999 a3,3 0 0 1 3,3 v6 a3,3 0 0 1 -3,3 h-119.39999999999999 z" fill="#FEB800"/>
+<text x="16" y="384" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="15" font-weight="600" fill="#16171c">What kind of animal would the Tasmanian Tiger be classified as?</text>
+<circle cx="24" cy="412" r="6" fill="none" stroke="#515158" stroke-width="1.5"/>
+<text x="44" y="416" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#16171c">Marsupial</text>
+<path d="M420,404 h136.4 a3,3 0 0 1 3,3 v6 a3,3 0 0 1 -3,3 h-136.4 z" fill="#FEB800"/>
+<circle cx="24" cy="436" r="6" fill="none" stroke="#515158" stroke-width="1.5"/>
+<text x="44" y="440" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#16171c">Amphibian</text>
+<path d="M420,428 h3.8 a3,3 0 0 1 3,3 v6 a3,3 0 0 1 -3,3 h-3.8 z" fill="#b8b9e3"/>
+<circle cx="24" cy="460" r="6" fill="none" stroke="#515158" stroke-width="1.5"/>
+<text x="44" y="464" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#16171c">Canine</text>
+<path d="M420,452 h54.8 a3,3 0 0 1 3,3 v6 a3,3 0 0 1 -3,3 h-54.8 z" fill="#b8b9e3"/>
+<text x="16" y="496" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" fill="#515158">Illustrative items and scores. Replace with the exact items and real counts.</text>
+</svg>
