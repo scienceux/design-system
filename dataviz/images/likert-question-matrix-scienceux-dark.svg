@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" role="img" aria-label="A Likert block drawn as lines with clusters of dots at each score and averages marked.">
 <rect width="720" height="470" fill="#0a0a0c"/>
 <text x="16" y="34" font-family="'Source Serif 4',Georgia,serif" font-size="20" font-weight="500" fill="#fafafd">A Likert block, with how participants scored</text>
-<text font-family="'Work Sans',system-ui,sans-serif" font-size="13" fill="#d3d3db"><tspan x="16" y="56">Bars show the share of participants (n = 60) at each score. The diamond marks the average.</tspan></text>
+<text font-family="'Work Sans',system-ui,sans-serif" font-size="13" fill="#d3d3db"><tspan x="16" y="56">Bar height is the number of participants (n = 60) at each score. The diamond marks the average.</tspan></text>
 <text x="312" y="100" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#fafafd">1</text>
 <text x="312" y="114" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">Strongly</text>
 <text x="312" y="126" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">disagree</text>
@@ -21,12 +21,11 @@
 <line x1="464" x2="464" y1="200" y2="205" stroke="#d3d3db" stroke-width="1.5"/>
 <line x1="540" x2="540" y1="200" y2="205" stroke="#d3d3db" stroke-width="1.5"/>
 <line x1="616" x2="616" y1="200" y2="205" stroke="#d3d3db" stroke-width="1.5"/>
-<path d="M298,199 v-3.6 a3,3 0 0 1 3,-3 h22 a3,3 0 0 1 3,3 v3.6 z" fill="#5d5a9a"/>
-<path d="M374,199 v-10.2 a3,3 0 0 1 3,-3 h22 a3,3 0 0 1 3,3 v10.2 z" fill="#5d5a9a"/>
-<path d="M450,199 v-19.0 a3,3 0 0 1 3,-3 h22 a3,3 0 0 1 3,3 v19.0 z" fill="#5d5a9a"/>
-<path d="M526,199 v-49.8 a3,3 0 0 1 3,-3 h22 a3,3 0 0 1 3,3 v49.8 z" fill="#5d5a9a"/>
-<text x="540" y="142.2" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="500" fill="#fafafd">40%</text>
-<path d="M602,199 v-34.4 a3,3 0 0 1 3,-3 h22 a3,3 0 0 1 3,3 v34.4 z" fill="#5d5a9a"/>
+<path d="M307,199 v-4.1 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v4.1 z" fill="#5d5a9a"/>
+<path d="M383,199 v-10.7 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v10.7 z" fill="#5d5a9a"/>
+<path d="M459,199 v-19.5 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v19.5 z" fill="#5d5a9a"/>
+<path d="M535,199 v-50.3 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v50.3 z" fill="#5d5a9a"/>
+<path d="M611,199 v-34.9 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v34.9 z" fill="#5d5a9a"/>
 <path d="M522.3,209 l-6,-8 l6,-8 l6,8 z" fill="#FEB800" stroke="#0a0a0c" stroke-width="1.2" transform="translate(0,0)"/>
 <text x="704" y="204" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#fafafd">3.8</text>
 <text x="16" y="264" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#fafafd">The slide design was easy to follow.</text>
@@ -36,12 +35,11 @@
 <line x1="464" x2="464" y1="268" y2="273" stroke="#d3d3db" stroke-width="1.5"/>
 <line x1="540" x2="540" y1="268" y2="273" stroke="#d3d3db" stroke-width="1.5"/>
 <line x1="616" x2="616" y1="268" y2="273" stroke="#d3d3db" stroke-width="1.5"/>
-<path d="M298,267 v-1.4 a3,3 0 0 1 3,-3 h22 a3,3 0 0 1 3,3 v1.4 z" fill="#5d5a9a"/>
-<path d="M374,267 v-8.0 a3,3 0 0 1 3,-3 h22 a3,3 0 0 1 3,3 v8.0 z" fill="#5d5a9a"/>
-<path d="M450,267 v-25.6 a3,3 0 0 1 3,-3 h22 a3,3 0 0 1 3,3 v25.6 z" fill="#5d5a9a"/>
-<path d="M526,267 v-45.4 a3,3 0 0 1 3,-3 h22 a3,3 0 0 1 3,3 v45.4 z" fill="#5d5a9a"/>
-<text x="540" y="214.6" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="500" fill="#fafafd">37%</text>
-<path d="M602,267 v-36.6 a3,3 0 0 1 3,-3 h22 a3,3 0 0 1 3,3 v36.6 z" fill="#5d5a9a"/>
+<path d="M307,267 v-1.9 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v1.9 z" fill="#5d5a9a"/>
+<path d="M383,267 v-8.5 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v8.5 z" fill="#5d5a9a"/>
+<path d="M459,267 v-26.1 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v26.1 z" fill="#5d5a9a"/>
+<path d="M535,267 v-45.9 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v45.9 z" fill="#5d5a9a"/>
+<path d="M611,267 v-37.1 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v37.1 z" fill="#5d5a9a"/>
 <path d="M526.1,277 l-6,-8 l6,-8 l6,8 z" fill="#FEB800" stroke="#0a0a0c" stroke-width="1.2" transform="translate(0,0)"/>
 <text x="704" y="272" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#fafafd">3.8</text>
 <text x="16" y="332" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#fafafd">I would use this style in my own talks.</text>
@@ -51,12 +49,11 @@
 <line x1="464" x2="464" y1="336" y2="341" stroke="#d3d3db" stroke-width="1.5"/>
 <line x1="540" x2="540" y1="336" y2="341" stroke="#d3d3db" stroke-width="1.5"/>
 <line x1="616" x2="616" y1="336" y2="341" stroke="#d3d3db" stroke-width="1.5"/>
-<path d="M298,335 v-10.2 a3,3 0 0 1 3,-3 h22 a3,3 0 0 1 3,3 v10.2 z" fill="#5d5a9a"/>
-<path d="M374,335 v-19.0 a3,3 0 0 1 3,-3 h22 a3,3 0 0 1 3,3 v19.0 z" fill="#5d5a9a"/>
-<path d="M450,335 v-32.2 a3,3 0 0 1 3,-3 h22 a3,3 0 0 1 3,3 v32.2 z" fill="#5d5a9a"/>
-<path d="M526,335 v-36.6 a3,3 0 0 1 3,-3 h22 a3,3 0 0 1 3,3 v36.6 z" fill="#5d5a9a"/>
-<text x="540" y="291.4" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="500" fill="#fafafd">30%</text>
-<path d="M602,335 v-19.0 a3,3 0 0 1 3,-3 h22 a3,3 0 0 1 3,3 v19.0 z" fill="#5d5a9a"/>
+<path d="M307,335 v-10.7 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v10.7 z" fill="#5d5a9a"/>
+<path d="M383,335 v-19.5 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v19.5 z" fill="#5d5a9a"/>
+<path d="M459,335 v-32.7 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v32.7 z" fill="#5d5a9a"/>
+<path d="M535,335 v-37.1 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v37.1 z" fill="#5d5a9a"/>
+<path d="M611,335 v-19.5 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v19.5 z" fill="#5d5a9a"/>
 <path d="M484.3,345 l-6,-8 l6,-8 l6,8 z" fill="#FEB800" stroke="#0a0a0c" stroke-width="1.2" transform="translate(0,0)"/>
 <text x="704" y="340" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#fafafd">3.3</text>
 <text x="16" y="400" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#fafafd">The slide design felt cluttered.</text>
@@ -66,12 +63,11 @@
 <line x1="464" x2="464" y1="404" y2="409" stroke="#d3d3db" stroke-width="1.5"/>
 <line x1="540" x2="540" y1="404" y2="409" stroke="#d3d3db" stroke-width="1.5"/>
 <line x1="616" x2="616" y1="404" y2="409" stroke="#d3d3db" stroke-width="1.5"/>
-<path d="M298,403 v-36.6 a3,3 0 0 1 3,-3 h22 a3,3 0 0 1 3,3 v36.6 z" fill="#5d5a9a"/>
-<path d="M374,403 v-41.0 a3,3 0 0 1 3,-3 h22 a3,3 0 0 1 3,3 v41.0 z" fill="#5d5a9a"/>
-<text x="388" y="355.0" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="500" fill="#fafafd">33%</text>
-<path d="M450,403 v-19.0 a3,3 0 0 1 3,-3 h22 a3,3 0 0 1 3,3 v19.0 z" fill="#5d5a9a"/>
-<path d="M526,403 v-14.6 a3,3 0 0 1 3,-3 h22 a3,3 0 0 1 3,3 v14.6 z" fill="#5d5a9a"/>
-<path d="M602,403 v-5.8 a3,3 0 0 1 3,-3 h22 a3,3 0 0 1 3,3 v5.8 z" fill="#5d5a9a"/>
+<path d="M307,403 v-37.1 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v37.1 z" fill="#5d5a9a"/>
+<path d="M383,403 v-41.5 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v41.5 z" fill="#5d5a9a"/>
+<path d="M459,403 v-19.5 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v19.5 z" fill="#5d5a9a"/>
+<path d="M535,403 v-15.1 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v15.1 z" fill="#5d5a9a"/>
+<path d="M611,403 v-6.3 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v6.3 z" fill="#5d5a9a"/>
 <path d="M413.3,413 l-6,-8 l6,-8 l6,8 z" fill="#FEB800" stroke="#0a0a0c" stroke-width="1.2" transform="translate(0,0)"/>
 <text x="704" y="408" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#fafafd">2.3</text>
 <text x="704" y="114" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="600" fill="#d3d3db">Average</text>

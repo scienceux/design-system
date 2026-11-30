@@ -24,11 +24,11 @@ Illustrative wording and data. Replace with the exact items and real scores.
 
 1. **Show the item as participants saw it.** Exact wording, exact labels, same order and point count. Do not tidy the text. If the survey tool randomised item order, say so in the caption.
 2. **The scale is a line, not circles.** A horizontal line with a tick and a number at each point, labels under the ticks. Disagree on the left. Label every point the study labelled.
-3. **Show how people scored.** A bar rises from each tick, height proportional to the number of participants, in `data-context`. Label the share (%) above the bars in a single item, and above the tallest bar only in a block. Same height scale across rows. State n in the subtitle.
+3. **Show how people scored.** A thin bar rises from each tick, height proportional to the number of participants. No percentages or counts on the bars. Light mode uses `data-reference` (navy-500) for enough contrast, dark uses `data-context`. Same height scale across rows. State n in the subtitle.
 4. **Mark the average.** A diamond on the line at the mean, gold fill (`data-accent`) with a ring in the text colour. In a block, print the number at the row end under an "Average" header.
 5. **Same scale for every row.** A block shares one header of numbers and labels, and every row line has the same length and ticks.
 6. **Reverse-scored items stay as asked.** Note it in the caption.
-7. **Caption says what the figure is.** "Likert items as presented to participants, with scores (n = 60). Bars show the share of participants at each score. Diamonds mark the average. Items in presented order." Give number of items, points and who answered.
+7. **Caption says what the figure is.** "Likert items as presented to participants, with scores (n = 60). Bar height is the number of participants at each score. Diamonds mark the average. Items in presented order." Give number of items, points and who answered.
 8. **Number items when there are several** ("Item 3 of 12") so the text and figure can point at each other.
 9. **One highlight only.** The diamond is the only gold. No colour per point.
 
@@ -43,7 +43,7 @@ Illustrative wording and data. Replace with the exact items and real scores.
 | Part | Token |
 |---|---|
 | Scale line and ticks | `text-secondary` |
-| Score bars | `data-context` |
+| Score bars | `data-reference` (light), `data-context` (dark) |
 | Average diamond | `data-accent` with a `text-primary` ring |
 | Statement and numbers | `text-primary` |
 | Point labels and counter | `text-secondary` |

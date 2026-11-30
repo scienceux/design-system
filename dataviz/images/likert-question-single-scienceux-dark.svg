@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" role="img" aria-label="A Likert item drawn as a line with clusters of dots at each score and the average marked.">
 <rect width="720" height="470" fill="#0a0a0c"/>
 <text x="16" y="34" font-family="'Source Serif 4',Georgia,serif" font-size="20" font-weight="500" fill="#fafafd">A single Likert item, with how participants scored</text>
-<text font-family="'Work Sans',system-ui,sans-serif" font-size="13" fill="#d3d3db"><tspan x="16" y="56">Bars show the share of participants (n = 60) at each score. The diamond marks the average.</tspan></text>
+<text font-family="'Work Sans',system-ui,sans-serif" font-size="13" fill="#d3d3db"><tspan x="16" y="56">Bar height is the number of participants (n = 60) at each score. The diamond marks the average.</tspan></text>
 <rect x="16" y="96" width="688" height="310" rx="8" fill="#16171c"/>
 <text x="40" y="130" text-anchor="start" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" font-weight="600" fill="#d3d3db">ITEM 3 OF 12</text>
 <text x="40" y="164" text-anchor="start" font-family="'Source Serif 4',Georgia,serif" font-size="22" font-weight="500" fill="#fafafd">The slide design looked attractive.</text>
@@ -16,16 +16,11 @@
 <text x="480" y="380" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#d3d3db">Agree</text>
 <line x1="600" x2="600" y1="340" y2="347" stroke="#d3d3db" stroke-width="2"/><text x="600" y="364" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#fafafd">5</text>
 <text x="600" y="380" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#d3d3db">Strongly agree</text>
-<path d="M98,338 v-11.6 a4,4 0 0 1 4,-4 h36 a4,4 0 0 1 4,4 v11.6 z" fill="#5d5a9a"/>
-<text x="120" y="316.4" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="500" fill="#fafafd">5%</text>
-<path d="M218,338 v-27.2 a4,4 0 0 1 4,-4 h36 a4,4 0 0 1 4,4 v27.2 z" fill="#5d5a9a"/>
-<text x="240" y="300.8" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="500" fill="#fafafd">10%</text>
-<path d="M338,338 v-48.0 a4,4 0 0 1 4,-4 h36 a4,4 0 0 1 4,4 v48.0 z" fill="#5d5a9a"/>
-<text x="360" y="280.0" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="500" fill="#fafafd">17%</text>
-<path d="M458,338 v-120.8 a4,4 0 0 1 4,-4 h36 a4,4 0 0 1 4,4 v120.8 z" fill="#5d5a9a"/>
-<text x="480" y="207.2" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="500" fill="#fafafd">40%</text>
-<path d="M578,338 v-84.4 a4,4 0 0 1 4,-4 h36 a4,4 0 0 1 4,4 v84.4 z" fill="#5d5a9a"/>
-<text x="600" y="243.6" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="500" fill="#fafafd">28%</text>
+<path d="M113,339 v-12.6 a3,3 0 0 1 3,-3 h8 a3,3 0 0 1 3,3 v12.6 z" fill="#5d5a9a"/>
+<path d="M233,339 v-28.2 a3,3 0 0 1 3,-3 h8 a3,3 0 0 1 3,3 v28.2 z" fill="#5d5a9a"/>
+<path d="M353,339 v-49.0 a3,3 0 0 1 3,-3 h8 a3,3 0 0 1 3,3 v49.0 z" fill="#5d5a9a"/>
+<path d="M473,339 v-121.8 a3,3 0 0 1 3,-3 h8 a3,3 0 0 1 3,3 v121.8 z" fill="#5d5a9a"/>
+<path d="M593,339 v-85.4 a3,3 0 0 1 3,-3 h8 a3,3 0 0 1 3,3 v85.4 z" fill="#5d5a9a"/>
 <path d="M452.0,331 l7,9 l-7,9 l-7,-9 z" fill="#FEB800" stroke="#0a0a0c" stroke-width="1.5"/>
 <text x="452.0" y="303" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#d3d3db"></text>
 <text x="466.0" y="344" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#d3d3db"></text>
