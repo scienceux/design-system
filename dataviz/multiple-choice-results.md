@@ -1,4 +1,4 @@
-# Multiple-choice results
+# Multiple-choice results (charts)
 
 Status: draft. For Linear SCI-220.
 
@@ -10,7 +10,7 @@ Illustrative data.
 
 | Light | Dark |
 |---|---|
-| ![Multiple choice, light](images/multiple-choice-scienceux-light.svg) | ![Multiple choice, dark](images/multiple-choice-scienceux-dark.svg) |
+| ![Multiple choice, light](images/multiple-choice-results-scienceux-light.svg) | ![Multiple choice, dark](images/multiple-choice-results-scienceux-dark.svg) |
 
 ## Principles
 
@@ -19,7 +19,7 @@ Illustrative data.
 3. **Show the whole track.** A faint 100% track behind each bar makes the share easy to judge. Percentage right after the bar, vote count at the track end.
 4. **Title says the result.** "Chunked slides were the most popular style".
 5. **State n and whether one or several answers were allowed.** Percentages add to more than 100% when several are allowed; say so.
-6. **Ordered options (agreement, frequency, age bands):** mark the median with a diamond on the track, and the middle half as a span, the same way as `likert-scale.md`.
+6. **Ordered options (agreement, frequency, age bands):** mark the median with a diamond on the track, and the middle half as a span, the same way as `likert-results.md`.
 
 ## Colour and type
 

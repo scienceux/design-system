@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" role="img" aria-label="A Likert matrix with four statements and five labelled points.">
+<rect width="720" height="470" fill="#0a0a0c"/>
+<text x="16" y="34" font-family="'Source Serif 4',Georgia,serif" font-size="20" font-weight="500" fill="#fafafd">A Likert block, as participants saw it</text>
+<text font-family="'Work Sans',system-ui,sans-serif" font-size="13" fill="#d3d3db"><tspan x="16" y="56">Several statements share one set of labelled points.</tspan></text>
+<text x="400" y="112" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">Strongly</text>
+<text x="400" y="124" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">disagree</text>
+<text x="460" y="112" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">Disagree</text>
+<text x="520" y="112" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">Neutral</text>
+<text x="580" y="112" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">Agree</text>
+<text x="640" y="112" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">Strongly</text>
+<text x="640" y="124" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="400" fill="#d3d3db">agree</text>
+<text x="400" y="94" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#fafafd">1</text>
+<text x="460" y="94" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#fafafd">2</text>
+<text x="520" y="94" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#fafafd">3</text>
+<text x="580" y="94" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#fafafd">4</text>
+<text x="640" y="94" text-anchor="middle" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#fafafd">5</text>
+<line x1="16" x2="704" y1="136" y2="136" stroke="#d3d3db"/>
+<line x1="16" x2="704" y1="202" y2="202" stroke="#25262b"/>
+<text x="28" y="181" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#fafafd">The slide design looked attractive.</text>
+<circle cx="400" cy="176" r="10" fill="#0a0a0c" stroke="#9898cf" stroke-width="1.5"/>
+<circle cx="460" cy="176" r="10" fill="#0a0a0c" stroke="#9898cf" stroke-width="1.5"/>
+<circle cx="520" cy="176" r="10" fill="#0a0a0c" stroke="#9898cf" stroke-width="1.5"/>
+<circle cx="580" cy="176" r="10" fill="#0a0a0c" stroke="#9898cf" stroke-width="1.5"/>
+<circle cx="640" cy="176" r="10" fill="#0a0a0c" stroke="#9898cf" stroke-width="1.5"/>
+<line x1="16" x2="704" y1="260" y2="260" stroke="#25262b"/>
+<text x="28" y="239" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#fafafd">The slide design was easy to follow.</text>
+<circle cx="400" cy="234" r="10" fill="#0a0a0c" stroke="#9898cf" stroke-width="1.5"/>
+<circle cx="460" cy="234" r="10" fill="#0a0a0c" stroke="#9898cf" stroke-width="1.5"/>
+<circle cx="520" cy="234" r="10" fill="#0a0a0c" stroke="#9898cf" stroke-width="1.5"/>
+<circle cx="580" cy="234" r="10" fill="#0a0a0c" stroke="#9898cf" stroke-width="1.5"/>
+<circle cx="640" cy="234" r="10" fill="#0a0a0c" stroke="#9898cf" stroke-width="1.5"/>
+<line x1="16" x2="704" y1="318" y2="318" stroke="#25262b"/>
+<text x="28" y="297" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#fafafd">I would use this style in my own talks.</text>
+<circle cx="400" cy="292" r="10" fill="#0a0a0c" stroke="#9898cf" stroke-width="1.5"/>
+<circle cx="460" cy="292" r="10" fill="#0a0a0c" stroke="#9898cf" stroke-width="1.5"/>
+<circle cx="520" cy="292" r="10" fill="#0a0a0c" stroke="#9898cf" stroke-width="1.5"/>
+<circle cx="580" cy="292" r="10" fill="#0a0a0c" stroke="#9898cf" stroke-width="1.5"/>
+<circle cx="640" cy="292" r="10" fill="#0a0a0c" stroke="#9898cf" stroke-width="1.5"/>
+<line x1="16" x2="704" y1="376" y2="376" stroke="#25262b"/>
+<text x="28" y="355" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#fafafd">The slide design felt cluttered.</text>
+<circle cx="400" cy="350" r="10" fill="#0a0a0c" stroke="#9898cf" stroke-width="1.5"/>
+<circle cx="460" cy="350" r="10" fill="#0a0a0c" stroke="#9898cf" stroke-width="1.5"/>
+<circle cx="520" cy="350" r="10" fill="#0a0a0c" stroke="#9898cf" stroke-width="1.5"/>
+<circle cx="580" cy="350" r="10" fill="#0a0a0c" stroke="#9898cf" stroke-width="1.5"/>
+<circle cx="640" cy="350" r="10" fill="#0a0a0c" stroke="#9898cf" stroke-width="1.5"/>
+<line x1="16" x2="704" y1="376" y2="376" stroke="#25262b"/>
+<text x="16" y="458" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" fill="#d3d3db">Illustrative items. Replace with the exact wording used in the study.</text>
+</svg>

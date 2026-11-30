@@ -4,7 +4,8 @@ Newest first. One line per change: what changed, and which site or person it cam
 
 ## 2026-11-30
 
-- Added the diverging colour scale (`data-div-1` to `data-div-5`, gold arm to navy arm, grey middle) and draft guidance for Likert and multiple-choice results (`dataviz/likert-scale.md`, `dataviz/multiple-choice.md`), from SCI-220. Results show the average and middle half, like an online poll. No changes to existing tokens.
+- Added `dataviz/likert-question.md`: the Likert item and block as participants saw them, for methods sections. The earlier Likert and multiple-choice chart guidance is renamed `likert-results.md` and `multiple-choice-results.md`.
+- Added the diverging colour scale (`data-div-1` to `data-div-5`, gold arm to navy arm, grey middle) and draft guidance for Likert and multiple-choice results (`dataviz/likert-results.md`, `dataviz/multiple-choice-results.md`), from SCI-220. Results show the average and middle half, like an online poll. No changes to existing tokens.
 
 ## 2026-11-27
 

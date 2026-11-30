@@ -42,7 +42,7 @@ Run with the dataviz validator (OKLab colour difference, colour-blind simulation
 
 ## Not done yet
 
-- **Diverging scale** is in as `data-div-1` to `data-div-5` (gold arm, grey middle, navy arm). Used by `likert-scale.md`. Not yet run through the colour-blind validator.
+- **Diverging scale** is in as `data-div-1` to `data-div-5` (gold arm, grey middle, navy arm). Used by `likert-results.md`. Not yet run through the colour-blind validator.
 - **Status colours** (good, warning, error) already exist as `feedback-*`. Chart states should reuse them with an icon and label, not new colours.
 - **Neutrals** are now tinted toward the brand navy (same lightness as before, so contrast is unchanged). Sites pick this up when they next take the design system.
 - **Feedback colours and lime** are unchanged.

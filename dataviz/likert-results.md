@@ -1,6 +1,8 @@
-# Likert scale results
+# Likert results (charts)
 
 Status: draft. For Linear SCI-220 (and SCI-170).
+
+This is for showing results, in a results section. For the question itself, as participants saw it (methods), see `likert-question.md`.
 
 Use for ordered agreement questions (strongly disagree to strongly agree). The result should read like an online poll: you see the split at a glance, and the average is marked.
 
@@ -10,7 +12,7 @@ Illustrative data. Diverging bars centred on the neutral midpoint, with the aver
 
 | Light | Dark |
 |---|---|
-| ![Likert, light](images/likert-scale-scienceux-light.svg) | ![Likert, dark](images/likert-scale-scienceux-dark.svg) |
+| ![Likert, light](images/likert-results-scienceux-light.svg) | ![Likert, dark](images/likert-results-scienceux-dark.svg) |
 
 ## Principles
 
