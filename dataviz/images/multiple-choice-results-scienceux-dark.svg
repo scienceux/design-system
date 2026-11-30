@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" width="720" height="470" role="img" aria-label="Horizontal bars for a multiple-choice question, most popular option highlighted.">
+<rect width="720" height="470" fill="#0a0a0c"/>
+<text x="16" y="34" font-family="'Source Serif 4',Georgia,serif" font-size="20" font-weight="500" fill="#fafafd">Chunked slides were the most popular style</text>
+<text font-family="'Work Sans',system-ui,sans-serif" font-size="13" fill="#d3d3db"><tspan x="16" y="56">Which slide style did you prefer? n = 120, one answer each.</tspan></text>
+<text x="16" y="152" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="600" fill="#fafafd">Chunked</text>
+<rect x="170" y="130" width="520.0" height="40" rx="4" fill="#16171c"/>
+<rect x="170" y="130" width="270" height="40" rx="4" fill="#FEB800"/>
+<text x="450.40000000000003" y="156" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="16" font-weight="600" fill="#fafafd">52%</text>
+<text x="680.0" y="155" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#d3d3db">62 votes</text>
+<text x="16" y="224" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#fafafd">Bullets</text>
+<rect x="170" y="202" width="520.0" height="40" rx="4" fill="#16171c"/>
+<rect x="170" y="202" width="161" height="40" rx="4" fill="#5d5a9a"/>
+<text x="341.20000000000005" y="228" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="16" font-weight="400" fill="#fafafd">31%</text>
+<text x="680.0" y="227" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#d3d3db">37 votes</text>
+<text x="16" y="296" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#fafafd">Paragraphs</text>
+<rect x="170" y="274" width="520.0" height="40" rx="4" fill="#16171c"/>
+<rect x="170" y="274" width="88" height="40" rx="4" fill="#5d5a9a"/>
+<text x="268.4" y="300" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="16" font-weight="400" fill="#fafafd">17%</text>
+<text x="680.0" y="299" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="11" font-weight="400" fill="#d3d3db">20 votes</text>
+<text x="170" y="400" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="12" font-weight="600" fill="#fafafd">Most popular: Chunked, ahead of Bullets by 21 points.</text>
+<text x="16" y="458" font-family="'JetBrains Mono',ui-monospace,monospace" font-size="10" fill="#d3d3db">Illustrative data. Options sorted by votes. Bar track shows 100%.</text>
+</svg>
