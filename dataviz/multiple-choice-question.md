@@ -4,8 +4,8 @@ Use to show multiple-choice items in a methods section or appendix, as participa
 
 ## Versions
 
-- **Minimal** (`multiple-choice-question-minimal`): bold question stem, then the options in order under it, each with an empty circle (one answer allowed). No scores.
-- **Full** (`multiple-choice-question-full`): the same, plus a thin bar beside each option for how many participants chose it. The correct answer's bar is gold (`data-accent`); all others are quiet navy-300 (light) / navy-700 (dark), as in the Likert figure. Omit gold if the item has no correct answer.
+- **Minimal** (`multiple-choice-question-minimal`): bold question stem, then the options in order under it, each with an empty circle (one answer allowed). The correct answer gets a gold filled circle with a navy check and semibold text. No scores.
+- **Full** (`multiple-choice-question-full`): the same, plus a thin bar beside each option for how many participants chose it. The correct answer keeps the gold check and also gets a gold bar (`data-accent`); all others are quiet navy-300 (light) / navy-700 (dark), as in the Likert figure. Omit gold if the item has no correct answer.
 
 ## Principles
 
