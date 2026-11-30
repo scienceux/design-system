@@ -52,6 +52,7 @@ Illustrative wording and data. Replace with the exact items and real scores.
 | Point labels and counter | `text-secondary` |
 | Card (only when used — see anatomy) | `surface-raised` tone |
 | Connector line and row rules | `border-subtle` |
+| Footer / legend line (what a bar and the diamond mean, a source note) | `text-muted`, `font-mono text-caption` (12px) — not `text-secondary` or a smaller size; it's a full note someone will read, not a tiny label |
 
 Statement in a single item: `font-serif text-h5`. Block statements: `font-sans text-body`. Labels `font-sans text-body-xs`. Counter `font-mono` caption.
 
