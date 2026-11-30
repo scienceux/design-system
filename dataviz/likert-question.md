@@ -62,4 +62,4 @@ Statement in a single item: `font-serif text-h5`. Block statements: `font-sans t
 
 ## Minimal list version
 
-For methods text where scores are reported elsewhere: numbered statements plus one shared scale, no scores. Two layouts: `likert-question-list` (vertical scale beside the items, strongly agree at top) and `likert-question-list-horizontal` (scale above the items, strongly disagree at left). Use the exact item wording and scale labels.
+For methods text where scores are reported elsewhere: statements (unnumbered) plus one shared scale, no scores. Two layouts: `likert-question-list` (vertical scale beside the items, strongly agree at top) and `likert-question-list-horizontal` (scale above the items, strongly disagree at left). Use the exact item wording and scale labels.
