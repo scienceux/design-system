@@ -21,11 +21,11 @@
 <line x1="464" x2="464" y1="200" y2="205" stroke="#d3d3db" stroke-width="1.5"/>
 <line x1="540" x2="540" y1="200" y2="205" stroke="#d3d3db" stroke-width="1.5"/>
 <line x1="616" x2="616" y1="200" y2="205" stroke="#d3d3db" stroke-width="1.5"/>
-<path d="M307,199 v-4.1 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v4.1 z" fill="#5d5a9a"/>
-<path d="M383,199 v-10.7 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v10.7 z" fill="#5d5a9a"/>
-<path d="M459,199 v-19.5 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v19.5 z" fill="#5d5a9a"/>
-<path d="M535,199 v-50.3 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v50.3 z" fill="#5d5a9a"/>
-<path d="M611,199 v-34.9 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v34.9 z" fill="#5d5a9a"/>
+<path d="M308.5,199 v-2.0 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v2.0 z" fill="#5d5a9a"/>
+<path d="M384.5,199 v-6.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v6.5 z" fill="#5d5a9a"/>
+<path d="M460.5,199 v-12.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v12.5 z" fill="#5d5a9a"/>
+<path d="M536.5,199 v-33.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v33.5 z" fill="#5d5a9a"/>
+<path d="M612.5,199 v-23.0 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v23.0 z" fill="#5d5a9a"/>
 <path d="M522.3,209 l-6,-8 l6,-8 l6,8 z" fill="#FEB800" stroke="#0a0a0c" stroke-width="1.2" transform="translate(0,0)"/>
 <text x="704" y="204" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#fafafd">3.8</text>
 <text x="16" y="264" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#fafafd">The slide design was easy to follow.</text>
@@ -35,11 +35,11 @@
 <line x1="464" x2="464" y1="268" y2="273" stroke="#d3d3db" stroke-width="1.5"/>
 <line x1="540" x2="540" y1="268" y2="273" stroke="#d3d3db" stroke-width="1.5"/>
 <line x1="616" x2="616" y1="268" y2="273" stroke="#d3d3db" stroke-width="1.5"/>
-<path d="M307,267 v-1.9 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v1.9 z" fill="#5d5a9a"/>
-<path d="M383,267 v-8.5 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v8.5 z" fill="#5d5a9a"/>
-<path d="M459,267 v-26.1 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v26.1 z" fill="#5d5a9a"/>
-<path d="M535,267 v-45.9 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v45.9 z" fill="#5d5a9a"/>
-<path d="M611,267 v-37.1 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v37.1 z" fill="#5d5a9a"/>
+<path d="M308.5,267 v-0.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v0.5 z" fill="#5d5a9a"/>
+<path d="M384.5,267 v-5.0 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v5.0 z" fill="#5d5a9a"/>
+<path d="M460.5,267 v-17.0 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v17.0 z" fill="#5d5a9a"/>
+<path d="M536.5,267 v-30.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v30.5 z" fill="#5d5a9a"/>
+<path d="M612.5,267 v-24.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v24.5 z" fill="#5d5a9a"/>
 <path d="M526.1,277 l-6,-8 l6,-8 l6,8 z" fill="#FEB800" stroke="#0a0a0c" stroke-width="1.2" transform="translate(0,0)"/>
 <text x="704" y="272" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#fafafd">3.8</text>
 <text x="16" y="332" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#fafafd">I would use this style in my own talks.</text>
@@ -49,11 +49,11 @@
 <line x1="464" x2="464" y1="336" y2="341" stroke="#d3d3db" stroke-width="1.5"/>
 <line x1="540" x2="540" y1="336" y2="341" stroke="#d3d3db" stroke-width="1.5"/>
 <line x1="616" x2="616" y1="336" y2="341" stroke="#d3d3db" stroke-width="1.5"/>
-<path d="M307,335 v-10.7 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v10.7 z" fill="#5d5a9a"/>
-<path d="M383,335 v-19.5 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v19.5 z" fill="#5d5a9a"/>
-<path d="M459,335 v-32.7 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v32.7 z" fill="#5d5a9a"/>
-<path d="M535,335 v-37.1 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v37.1 z" fill="#5d5a9a"/>
-<path d="M611,335 v-19.5 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v19.5 z" fill="#5d5a9a"/>
+<path d="M308.5,335 v-6.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v6.5 z" fill="#5d5a9a"/>
+<path d="M384.5,335 v-12.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v12.5 z" fill="#5d5a9a"/>
+<path d="M460.5,335 v-21.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v21.5 z" fill="#5d5a9a"/>
+<path d="M536.5,335 v-24.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v24.5 z" fill="#5d5a9a"/>
+<path d="M612.5,335 v-12.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v12.5 z" fill="#5d5a9a"/>
 <path d="M484.3,345 l-6,-8 l6,-8 l6,8 z" fill="#FEB800" stroke="#0a0a0c" stroke-width="1.2" transform="translate(0,0)"/>
 <text x="704" y="340" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#fafafd">3.3</text>
 <text x="16" y="400" text-anchor="start" font-family="'Work Sans',system-ui,sans-serif" font-size="14" font-weight="400" fill="#fafafd">The slide design felt cluttered.</text>
@@ -63,11 +63,11 @@
 <line x1="464" x2="464" y1="404" y2="409" stroke="#d3d3db" stroke-width="1.5"/>
 <line x1="540" x2="540" y1="404" y2="409" stroke="#d3d3db" stroke-width="1.5"/>
 <line x1="616" x2="616" y1="404" y2="409" stroke="#d3d3db" stroke-width="1.5"/>
-<path d="M307,403 v-37.1 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v37.1 z" fill="#5d5a9a"/>
-<path d="M383,403 v-41.5 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v41.5 z" fill="#5d5a9a"/>
-<path d="M459,403 v-19.5 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v19.5 z" fill="#5d5a9a"/>
-<path d="M535,403 v-15.1 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v15.1 z" fill="#5d5a9a"/>
-<path d="M611,403 v-6.3 a2.5,2.5 0 0 1 2.5,-2.5 h5 a2.5,2.5 0 0 1 2.5,2.5 v6.3 z" fill="#5d5a9a"/>
+<path d="M308.5,403 v-24.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v24.5 z" fill="#5d5a9a"/>
+<path d="M384.5,403 v-27.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v27.5 z" fill="#5d5a9a"/>
+<path d="M460.5,403 v-12.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v12.5 z" fill="#5d5a9a"/>
+<path d="M536.5,403 v-9.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v9.5 z" fill="#5d5a9a"/>
+<path d="M612.5,403 v-3.5 a2.5,2.5 0 0 1 2.5,-2.5 h2 a2.5,2.5 0 0 1 2.5,2.5 v3.5 z" fill="#5d5a9a"/>
 <path d="M413.3,413 l-6,-8 l6,-8 l6,8 z" fill="#FEB800" stroke="#0a0a0c" stroke-width="1.2" transform="translate(0,0)"/>
 <text x="704" y="408" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="13" font-weight="600" fill="#fafafd">2.3</text>
 <text x="704" y="114" text-anchor="end" font-family="'Work Sans',system-ui,sans-serif" font-size="10" font-weight="600" fill="#d3d3db">Average</text>
